@@ -66,3 +66,43 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# --- Project Mayfly additions ---
+
+# Build output
+Debug/
+Release/
+*.elf
+*.hex
+*.map
+
+# STM32CubeIDE
+.metadata/
+.settings/
+*.launch
+
+# ESP-IDF
+sdkconfig.old
+managed_components/
+
+# KiCad
+*-backups/
+*.kicad_prl
+*.lck
+~*
+_autosave-*
+fp-info-cache
+
+# C#
+bin/
+obj/
+.vs/
+*.user
+
+# Python
+__pycache__/
+.venv/
+
+# System
+.DS_Store
+Thumbs.db
