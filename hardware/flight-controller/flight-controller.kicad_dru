@@ -1,0 +1,40 @@
+(version 1)
+
+# Mayfly flight controller: our own rules on top of KiCad's normal checks.
+# The antenna rules name two nets after capacitors C59 and C60. Update them if those parts are renumbered.
+
+# KiCad uses the last rule that fits, so the general rules come first and the strict ones after them.
+
+(rule "Vias are at least 0.5 mm with a 0.3 mm hole"
+	(condition "A.Type == 'Via'")
+	(constraint via_diameter (min 0.5mm))
+	(constraint hole_size (min 0.3mm)))
+
+(rule "Tracks are at least 0.15 mm"
+	(condition "A.Type == 'Track'")
+	(constraint track_width (min 0.15mm)))
+
+(rule "Inner layers stay whole: no tracks in ground or 3.3 V"
+	(layer inner)
+	(condition "A.Type == 'Track'")
+	(constraint disallow track))
+
+(rule "Antenna path is 0.32 mm wide"
+	(condition "(A.NetName == '*RF_ANT' || A.NetName == '*C59-Pad1)' || A.NetName == '*C60-Pad1)' || A.NetName == '*RFIO)')")
+	(constraint track_width (min 0.28mm) (opt 0.32mm) (max 0.33mm)))
+
+(rule "Antenna path stays on the top layer"
+	(condition "(A.NetName == '*RF_ANT' || A.NetName == '*C59-Pad1)' || A.NetName == '*C60-Pad1)' || A.NetName == '*RFIO)')")
+	(constraint disallow via))
+
+(rule "Signals stay 1 mm away from the antenna track"
+	(condition "(A.NetName == '*RF_ANT' || A.NetName == '*C59-Pad1)' || A.NetName == '*C60-Pad1)' || A.NetName == '*RFIO)') && A.Type == 'Track' && B.Type == 'Track' && B.NetName != 'GND' && B.NetName != '*RF_ANT' && B.NetName != '*C59-Pad1)' && B.NetName != '*C60-Pad1)' && B.NetName != '*RFIO)'")
+	(constraint clearance (min 1mm)))
+
+(rule "No vias under or beside the gyro and barometer"
+	(condition "A.Type == 'Via' && (A.intersectsCourtyard('U9') || A.intersectsCourtyard('U10'))")
+	(constraint disallow via))
+
+(rule "Sensor signals stay 1 mm away from the converters' switching copper"
+	(condition "A.NetName == '*IMU_*' && (B.NetName == '*U1-SW)' || B.NetName == '*U2-SW)' || B.NetName == '*U3-SW)')")
+	(constraint clearance (min 1mm)))

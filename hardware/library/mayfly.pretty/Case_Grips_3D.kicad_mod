@@ -1,0 +1,100 @@
+(footprint "Case_Grips_3D"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "3D view of the gamepad case only, nothing on the board. Delete or hide it at any time")
+	(property "Reference" "CASE3"
+		(at 30 46 0)
+		(layer "Dwgs.User")
+		(uuid "a9ab18f6-7643-47e6-b662-55db6e127480")
+		(effects
+			(font
+				(size 2.5 2.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(property "Value" "Case_Grips_3D"
+		(at 0 0 0)
+		(layer "Dwgs.User")
+		(hide yes)
+		(uuid "0b88d9df-4889-40a1-bd69-edd824b12496")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "def1d18c-b0a9-4cfb-992f-a4e476492dfe")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e44697d4-ec66-4ba1-be82-ebea97182737")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../mechanical/gamepad/kicad_3d/grip_left.wrl"
+		(offset
+			(xyz 0 0 9.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/../../mechanical/gamepad/kicad_3d/grip_right.wrl"
+		(offset
+			(xyz 0 0 9.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/../../mechanical/gamepad/RadioMaster_Zorro_gimbal_PLACEHOLDER.step"
+		(offset
+			(xyz -75 8 7.3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+	(model "${KIPRJMOD}/../../mechanical/gamepad/RadioMaster_Zorro_gimbal_PLACEHOLDER.step"
+		(offset
+			(xyz 75 8 7.3)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 90)
+		)
+	)
+)

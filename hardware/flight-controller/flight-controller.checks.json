@@ -1,0 +1,198 @@
+{
+ "capacitors": {
+  "max_mm": 2.0,
+  "supply_nets": [
+   "+3V3*",
+   "3V3*",
+   "VDD_IN",
+   "DCC*",
+   "VBAT",
+   "+5V",
+   "+5V_AUX"
+  ],
+  "skip": [
+   "U14",
+   "U15",
+   "U16",
+   "U17",
+   "U18",
+   "U5",
+   "U4.5",
+   "U6.3",
+   "U7.3",
+   "U7.6",
+   "U10.6",
+   "U6.1"
+  ]
+ },
+ "sensors": [
+  {
+   "ref": "U9",
+   "name": "gyro",
+   "hole_mm": 2,
+   "plug_mm": 8,
+   "part_mm": 1,
+   "testpoint_mm": 3,
+   "centre_mm": 8,
+   "hot": {
+    "U8": 4,
+    "U1": 12,
+    "U2": 12,
+    "U3": 12,
+    "L1": 12,
+    "L2": 12,
+    "L3": 12,
+    "D2": 10,
+    "D3": 10,
+    "U13": 4.5
+   }
+  },
+  {
+   "ref": "U10",
+   "name": "barometer",
+   "hole_mm": 2,
+   "plug_mm": 5,
+   "part_mm": 0.5,
+   "testpoint_mm": 2,
+   "hot": {
+    "U8": 4,
+    "U1": 10,
+    "U2": 10,
+    "U3": 10,
+    "D2": 10,
+    "D3": 10,
+    "U13": 5
+   }
+  }
+ ],
+ "distances": [
+  {
+   "from": "C5.1",
+   "to": "U1.3",
+   "max_mm": 2,
+   "why": "Flight 5 V: small input capacitor"
+  },
+  {
+   "from": "C4.1",
+   "to": "U1.3",
+   "max_mm": 3.5,
+   "why": "Flight 5 V: input capacitor"
+  },
+  {
+   "from": "C11.1",
+   "to": "U2.3",
+   "max_mm": 2,
+   "why": "Video 5 V: small input capacitor"
+  },
+  {
+   "from": "C10.1",
+   "to": "U2.3",
+   "max_mm": 3.5,
+   "why": "Video 5 V: input capacitor"
+  },
+  {
+   "from": "C15.1",
+   "to": "U3.4",
+   "max_mm": 2.5,
+   "why": "3.3 V: input capacitor"
+  },
+  {
+   "from": "R8.2",
+   "to": "U1.4",
+   "max_mm": 4,
+   "why": "Flight 5 V: feedback"
+  },
+  {
+   "from": "R15.2",
+   "to": "U2.4",
+   "max_mm": 4,
+   "why": "Video 5 V: feedback"
+  },
+  {
+   "from": "C26.1",
+   "to": "U8.48",
+   "max_mm": 2.5,
+   "why": "Processor core capacitor 1"
+  },
+  {
+   "from": "C27.1",
+   "to": "U8.73",
+   "max_mm": 2.5,
+   "why": "Processor core capacitor 2"
+  },
+  {
+   "from": "Y1.1",
+   "to": "U8.12",
+   "max_mm": 8,
+   "why": "Processor crystal"
+  },
+  {
+   "from": "Y1.3",
+   "to": "U8.13",
+   "max_mm": 8,
+   "why": "Processor crystal"
+  },
+  {
+   "from": "C18.1",
+   "to": "U4.5",
+   "max_mm": 2,
+   "why": "Quiet 3.3 V: output capacitor"
+  },
+  {
+   "from": "C64.1",
+   "to": "U7.1",
+   "max_mm": 2.5,
+   "why": "Current limiter for lights and distance sensor: input capacitor"
+  },
+  {
+   "from": "C23.1",
+   "to": "U6.1",
+   "max_mm": 2.5,
+   "why": "Current limiter for the GPS: 1 uF input capacitor"
+  }
+ ],
+ "nets": [
+  {
+   "why": "Battery copper",
+   "nets": [
+    "BAT_IN",
+    "VBAT_IN",
+    "VBAT"
+   ],
+   "min_width_mm": 1.0
+  },
+  {
+   "why": "5 V",
+   "nets": [
+    "+5V",
+    "+5V_VID",
+    "5V_FLIGHT"
+   ],
+   "min_width_mm": 0.8
+  },
+  {
+   "why": "Sensor and memory bus",
+   "nets": [
+    "IMU_SCK",
+    "LOG_SCK",
+    "RF_SCK"
+   ],
+   "max_length_mm": 50,
+   "ground_via_mm": 2
+  }
+ ],
+ "pairs": [
+  {
+   "why": "USB pair",
+   "a": "USB_DP",
+   "b": "USB_DM",
+   "max_diff_mm": 2
+  },
+  {
+   "why": "CAN pair",
+   "a": "CANH",
+   "b": "CANL",
+   "max_diff_mm": 5
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+(version 1)
+
+# Mayfly motor board: our own rules on top of KiCad's normal checks.
+# KiCad uses the last rule that fits, so the general rules come first.
+# The outer copper is 2 oz. JLCPCB needs 0.15 mm tracks and gaps for that.
+
+(rule "Ground layer stays whole: no tracks"
+	(layer "In1.Cu")
+	(condition "A.Type == 'Track'")
+	(constraint disallow track))
+
+(rule "2 oz copper: tracks at least 0.15 mm"
+	(condition "A.Type == 'Track'")
+	(constraint track_width (min 0.15mm)))
+
+(rule "2 oz copper: gaps at least 0.15 mm"
+	(constraint clearance (min 0.15mm)))
+
+(rule "Gate tracks are at least 0.25 mm wide"
+	(condition "A.Type == 'Track' && (A.NetName == '*/GH?' || A.NetName == '*/GL?' || A.NetName == 'Net-(Q*-G)')")
+	(constraint track_width (min 0.25mm) (opt 0.38mm)))
+
+(rule "Current sensing stays 0.4 mm away from switching copper"
+	(condition "A.Type == 'Track' && (A.NetName == '/M?_?_P' || A.NetName == '/M?_?_N') && (B.NetName == '*/PHASE_?' || B.NetName == '*/BOOT?' || B.NetName == '*/GH?' || B.NetName == '*/GL?')")
+	(constraint clearance (min 0.4mm)))
+
+(rule "Vias are at least 0.4 mm with a 0.2 mm hole"
+	(condition "A.Type == 'Via'")
+	(constraint via_diameter (min 0.4mm))
+	(constraint hole_size (min 0.2mm)))
+
+(rule "Heatsink posts: only ground copper within 3.6 mm of the mounting holes, underside"
+	(layer "B.Cu")
+	(condition "A.memberOfFootprint('H?') && B.NetName != 'GND' && B.NetName != ''")
+	(constraint hole_clearance (min 1.6mm)))

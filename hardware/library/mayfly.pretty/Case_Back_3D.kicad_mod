@@ -1,0 +1,67 @@
+(footprint "Case_Back_3D"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "3D view of the gamepad case only, nothing on the board. Delete or hide it at any time")
+	(property "Reference" "CASE2"
+		(at 0 46 0)
+		(layer "Dwgs.User")
+		(uuid "0cbc4a2a-9aec-4348-9986-ba745a15787f")
+		(effects
+			(font
+				(size 2.5 2.5)
+				(thickness 0.3)
+			)
+		)
+	)
+	(property "Value" "Case_Back_3D"
+		(at 0 0 0)
+		(layer "Dwgs.User")
+		(hide yes)
+		(uuid "3700508b-27d8-4fb1-b26c-3f2ae5a7f3fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3494f1d8-561d-4b94-b66a-ba2cf79afafd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b873afbc-d3ac-40a7-9e33-2239816a0d0f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../../mechanical/gamepad/kicad_3d/case_back.step"
+		(offset
+			(xyz 0 0 9.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,20 @@
+{
+ "capacitors": {
+  "max_mm": 2.0,
+  "supply_nets": [
+   "+3V3*",
+   "3V3*",
+   "VSYS",
+   "VDD*"
+  ],
+  "skip": []
+ },
+ "pairs": [
+  {
+   "why": "USB pair",
+   "a": "USB_DP",
+   "b": "USB_DM",
+   "max_diff_mm": 2
+  }
+ ]
+}

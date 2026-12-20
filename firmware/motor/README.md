@@ -1,5 +1,5 @@
 # Motor firmware
 
-Runs on each STSPIN32G4: FOC motor control. No operating system.
+Runs on the two STM32G474 on the motor board: FOC motor control, two motors per chip. No operating system.
 
 Status: not started.

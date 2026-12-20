@@ -6,8 +6,6 @@ A small FPV drone in the style of a DJI Mavic, designed and built from scratch a
 
 ## Plan
 
-The full plan is in [Mayfly: DIY FPV drone project plan](https://claude.ai/artifact/EmeCdSetBx9bcxNS3s5dbG) (private until shared).
-
 1. Gamepad and control radio
 2. The stack: motor board, flight controller and thrust stand
 3. Airframe and flight firmware

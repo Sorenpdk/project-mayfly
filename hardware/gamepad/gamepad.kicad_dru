@@ -1,0 +1,36 @@
+(version 1)
+
+# Mayfly gamepad: our own rules on top of KiCad's normal checks.
+# The antenna rules name four nets, two of them after capacitors C40 and C41.
+# If those parts are renumbered, update the names here.
+# KiCad reads this file automatically because it has the same name as the project.
+
+(rule "Inner layers stay whole: no tracks in ground or 3.3 V"
+	(layer inner)
+	(condition "A.Type == 'Track'")
+	(constraint disallow track))
+
+(rule "Antenna path is 0.32 mm wide"
+	(condition "(A.NetName == '*RF_ANT' || A.NetName == '*C40-Pad1)' || A.NetName == '*C41-Pad1)' || A.NetName == '*RFIO)')")
+	(constraint track_width (min 0.31mm) (opt 0.32mm) (max 0.33mm)))
+
+(rule "Antenna path stays on the top layer"
+	(condition "(A.NetName == '*RF_ANT' || A.NetName == '*C40-Pad1)' || A.NetName == '*C41-Pad1)' || A.NetName == '*RFIO)')")
+	(constraint disallow via))
+
+(rule "Signals stay 1 mm away from the antenna track"
+	(condition "(A.NetName == '*RF_ANT' || A.NetName == '*C40-Pad1)' || A.NetName == '*C41-Pad1)' || A.NetName == '*RFIO)') && A.Type == 'Track' && B.Type == 'Track' && B.NetName != 'GND' && B.NetName != '*RF_ANT' && B.NetName != '*C40-Pad1)' && B.NetName != '*C41-Pad1)' && B.NetName != '*RFIO)'")
+	(constraint clearance (min 1mm)))
+
+(rule "Battery copper is at least 1 mm wide"
+	(condition "A.NetName == '*CELL_RAW'")
+	(constraint track_width (min 1mm)))
+
+(rule "Sticks stay 1 mm away from the 3.3 V converter's noisy side"
+	(condition "(A.NetName == '*STICK_*' || A.NetName == '*X_RAW' || A.NetName == '*Y_RAW') && (B.NetName == '*U3-L1)' || B.NetName == '*U3-L2)')")
+	(constraint clearance (min 1mm)))
+
+(rule "Vias are at least 0.5 mm with a 0.3 mm hole"
+	(condition "A.Type == 'Via'")
+	(constraint via_diameter (min 0.5mm))
+	(constraint hole_size (min 0.3mm)))

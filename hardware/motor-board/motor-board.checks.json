@@ -1,0 +1,244 @@
+{
+ "capacitors": {
+  "max_mm": 2.0,
+  "supply_nets": [
+   "+3V3",
+   "3V3A",
+   "VBAT",
+   "VCC"
+  ],
+  "skip": []
+ },
+ "distances": [
+  {
+   "from": "C7.1",
+   "to": "U2.5",
+   "max_mm": 2,
+   "why": "3.3 V/10 V converter: small input capacitor"
+  },
+  {
+   "from": "C12.1",
+   "to": "U3.5",
+   "max_mm": 2,
+   "why": "Converter: small input capacitor"
+  },
+  {
+   "from": "C6.1",
+   "to": "U2.5",
+   "max_mm": 3.5,
+   "why": "Converter: input capacitor"
+  },
+  {
+   "from": "C11.1",
+   "to": "U3.5",
+   "max_mm": 3.5,
+   "why": "Converter: input capacitor"
+  },
+  {
+   "from": "C105.1",
+   "to": "U101.20",
+   "max_mm": 2.5,
+   "why": "Motor 1: bootstrap capacitor"
+  },
+  {
+   "from": "C108.1",
+   "to": "U101.17",
+   "max_mm": 2.5,
+   "why": "Motor 1: bootstrap capacitor"
+  },
+  {
+   "from": "C111.1",
+   "to": "U101.14",
+   "max_mm": 2.5,
+   "why": "Motor 1: bootstrap capacitor"
+  },
+  {
+   "from": "C102.1",
+   "to": "U101.4",
+   "max_mm": 2,
+   "why": "Motor 1: small gate supply capacitor"
+  },
+  {
+   "from": "C205.1",
+   "to": "U201.20",
+   "max_mm": 2.5,
+   "why": "Motor 2: bootstrap capacitor"
+  },
+  {
+   "from": "C208.1",
+   "to": "U201.17",
+   "max_mm": 2.5,
+   "why": "Motor 2: bootstrap capacitor"
+  },
+  {
+   "from": "C211.1",
+   "to": "U201.14",
+   "max_mm": 2.5,
+   "why": "Motor 2: bootstrap capacitor"
+  },
+  {
+   "from": "C202.1",
+   "to": "U201.4",
+   "max_mm": 2,
+   "why": "Motor 2: small gate supply capacitor"
+  },
+  {
+   "from": "C305.1",
+   "to": "U301.20",
+   "max_mm": 2.5,
+   "why": "Motor 3: bootstrap capacitor"
+  },
+  {
+   "from": "C308.1",
+   "to": "U301.17",
+   "max_mm": 2.5,
+   "why": "Motor 3: bootstrap capacitor"
+  },
+  {
+   "from": "C311.1",
+   "to": "U301.14",
+   "max_mm": 2.5,
+   "why": "Motor 3: bootstrap capacitor"
+  },
+  {
+   "from": "C302.1",
+   "to": "U301.4",
+   "max_mm": 2,
+   "why": "Motor 3: small gate supply capacitor"
+  },
+  {
+   "from": "C405.1",
+   "to": "U401.20",
+   "max_mm": 2.5,
+   "why": "Motor 4: bootstrap capacitor"
+  },
+  {
+   "from": "C408.1",
+   "to": "U401.17",
+   "max_mm": 2.5,
+   "why": "Motor 4: bootstrap capacitor"
+  },
+  {
+   "from": "C411.1",
+   "to": "U401.14",
+   "max_mm": 2.5,
+   "why": "Motor 4: bootstrap capacitor"
+  },
+  {
+   "from": "C402.1",
+   "to": "U401.4",
+   "max_mm": 2,
+   "why": "Motor 4: small gate supply capacitor"
+  }
+ ],
+ "nets": [
+  {
+   "why": "Gate track (TI: 0.25 mm or wider, few vias)",
+   "nets": [
+    "GH?",
+    "GL?",
+    "Net-(Q*-G)"
+   ],
+   "min_width_mm": 0.25,
+   "max_vias": 2,
+   "max_length_mm": 25
+  },
+  {
+   "why": "10 V gate supply",
+   "nets": [
+    "+10V",
+    "VCC"
+   ],
+   "min_width_mm": 0.4
+  },
+  {
+   "why": "Clock",
+   "nets": [
+    "CLK1",
+    "CLK2"
+   ],
+   "max_length_mm": 60,
+   "ground_via_mm": 2
+  }
+ ],
+ "pairs": [
+  {
+   "why": "CAN pair",
+   "a": "CANH",
+   "b": "CANL",
+   "max_diff_mm": 5
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M1_A_P",
+   "b": "M1_A_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M1_B_P",
+   "b": "M1_B_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M1_C_P",
+   "b": "M1_C_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M2_A_P",
+   "b": "M2_A_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M2_B_P",
+   "b": "M2_B_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M2_C_P",
+   "b": "M2_C_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M3_A_P",
+   "b": "M3_A_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M3_B_P",
+   "b": "M3_B_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M3_C_P",
+   "b": "M3_C_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M4_A_P",
+   "b": "M4_A_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M4_B_P",
+   "b": "M4_B_N",
+   "max_diff_mm": 3
+  },
+  {
+   "why": "Current sensing pair",
+   "a": "M4_C_P",
+   "b": "M4_C_N",
+   "max_diff_mm": 3
+  }
+ ]
+}
