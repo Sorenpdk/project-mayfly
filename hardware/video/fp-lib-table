@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "mayfly")(type "KiCad")(uri "${KIPRJMOD}/../library/mayfly.pretty")(options "")(descr "Project Mayfly footprints"))
+)

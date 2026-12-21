@@ -164,3 +164,5 @@ Compared on 20 December 2026 with a finished open 4-in-1 board: 41.6 x 42.5 mm, 
 - Pads of the clock chip against the maker's drawing
 - JLCPCB numbers for most resistors and some other parts
 - Stock at LCSC on 20 December: 5,153 gate drivers, and 42 MOSFETs on one page (one board needs 28). Pages for the STM32G474RET6 showed from 0 to 126, and Newark had 1,952. DigiKey had over 9,000 MOSFETs. Check again before ordering
+
+Before routing or reviewing: work through `docs/references/CROSS-CHECK.md`.

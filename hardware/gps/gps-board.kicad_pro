@@ -1,0 +1,26 @@
+{
+  "board": {},
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "gps-board.kicad_pro",
+    "version": 1
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "ee6c5408-5f1e-55f9-b20e-8985a4921e35",
+      ""
+    ],
+    [
+      "9db687bc-bfe9-559f-b2eb-3b0b521caae9",
+      "1 GPS and compass"
+    ]
+  ],
+  "text_variables": {}
+}

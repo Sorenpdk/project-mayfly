@@ -17,7 +17,7 @@ A small FPV drone in the style of a DJI Mavic, designed and built from scratch a
 
 | Folder | Contents |
 |---|---|
-| `docs/` | Requirements, interfaces, decisions and test reports |
+| `docs/` | Requirements, interfaces, decisions, test reports and reading lists (`docs/references`) |
 | `hardware/` | Circuit boards (KiCad) |
 | `firmware/` | Firmware in C (CMake) |
 | `protocol/` | Message definitions that generate the C and C# code |

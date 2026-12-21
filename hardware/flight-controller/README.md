@@ -52,3 +52,5 @@ Open `flight-controller.kicad_pro` in KiCad. Our own symbols and footprints are 
 - Second pair of eyes on the schematic
 - Current on the 5 V rails: measure once the GPS, lights and video board exist
 - LCSC numbers for about 24 parts
+
+Before routing or reviewing: work through `docs/references/CROSS-CHECK.md`.

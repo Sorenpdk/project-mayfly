@@ -1,0 +1,38 @@
+(kicad_sch (version 20230121) (generator eeschema)
+
+  (uuid ee6c5408-5f1e-55f9-b20e-8985a4921e35)
+
+  (paper "A4")
+
+  (title_block
+    (title "Mayfly GPS and compass board")
+    (date "2026-12-20")
+    (rev "0.1")
+    (company "Project Mayfly")
+    (comment 1 "First draft, not reviewed. Do not order boards from this version.")
+  )
+
+  (lib_symbols
+  )
+
+
+  (text "Project Mayfly: GPS and compass board" (at 25.4 20.32 0)
+    (effects (font (size 4 4) bold) (justify left top))
+    (uuid 45379b22-77d2-5031-a4d5-8b48e88a7a59))
+  (text "First draft. 30 x 30 mm, M2 holes 25 x 25. Antenna on top, parts below." (at 25.4 30.48 0)
+    (effects (font (size 1.8 1.8)) (justify left top))
+    (uuid b6318456-d282-5c9a-9508-1c6a17bb5260))
+  (sheet (at 25.4 50.8) (size 71.12 25.4) (fields_autoplaced)
+    (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid 9db687bc-bfe9-559f-b2eb-3b0b521caae9)
+    (property "Sheetname" "1 GPS and compass" (at 25.4 49.784 0) (effects (font (size 2 2)) (justify left bottom)))
+    (property "Sheetfile" "gps.kicad_sch" (at 25.4 77.216 0) (effects (font (size 1.27 1.27)) (justify left top)))
+    (instances (project "gps-board" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35" (page "2"))))
+  )
+  (text "MAX-M10S, LIS2MDL, 3.3 V" (at 27.94 60.96 0)
+    (effects (font (size 1.5 1.5)) (justify left top))
+    (uuid 203adbbe-8bb9-5b9b-b51d-24ac0c4c256b))
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

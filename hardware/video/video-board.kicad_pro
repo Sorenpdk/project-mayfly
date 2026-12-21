@@ -1,0 +1,38 @@
+{
+  "board": {},
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "video-board.kicad_pro",
+    "version": 1
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "ee6c5408-5f1e-55f9-b20e-8985a4921e35",
+      ""
+    ],
+    [
+      "c21f03a0-f7af-5366-9e18-aa897e1f8f64",
+      "1 Power"
+    ],
+    [
+      "3a597d03-ce8b-52c9-a41e-5745ee3f6dc8",
+      "2 Processor"
+    ],
+    [
+      "60dd81ac-a802-5b16-913a-ee24a05e928e",
+      "3 Wi-Fi"
+    ],
+    [
+      "dd6a73b2-3d9c-53bd-bca9-169780b84664",
+      "4 Camera and card"
+    ]
+  ],
+  "text_variables": {}
+}
