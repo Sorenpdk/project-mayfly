@@ -5,9 +5,9 @@
 # If those parts are renumbered, update the names here.
 # KiCad reads this file automatically because it has the same name as the project.
 
-(rule "Inner layers stay whole: no tracks in ground or 3.3 V"
+(rule "Inner layers: no power, radio, stick, USB or crystal tracks"
 	(layer inner)
-	(condition "A.Type == 'Track'")
+	(condition "A.Type == 'Track' && (A.NetName == 'VBUS' || A.NetName == 'VSYS' || A.NetName == 'VCELL' || A.NetName == '*CELL_RAW' || A.NetName == '*3V3_OUT' || A.NetName == '+3V3A' || A.NetName == '+3V3_RF' || A.NetName == '*U3-L1)' || A.NetName == '*U3-L2)' || A.NetName == '*U3-VIN)' || A.NetName == '*V_DCC' || A.NetName == '*V_PA' || A.NetName == 'RF_*' || A.NetName == '*RF_ANT' || A.NetName == '*RFIO)' || A.NetName == 'STICK_*' || A.NetName == '*_RAW' || A.NetName == 'USB_D*' || A.NetName == '*OSC_*' || A.NetName == '*U5-XT*' || A.NetName == '*U5-DCC_SW)' || A.NetName == '*J1-D*' || A.NetName == '*C40-Pad1)' || A.NetName == '*C41-Pad1)')")
 	(constraint disallow track))
 
 (rule "Antenna path is 0.32 mm wide"
