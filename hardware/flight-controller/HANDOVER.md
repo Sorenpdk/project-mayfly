@@ -1,6 +1,6 @@
 # Flight controller handover
 
-20 December 2026. Pick up from here.
+23 December 2026. Pick up from here.
 
 ## Where it stands
 
@@ -8,14 +8,14 @@
 |---|---|
 | Schematic | Done, five sheets, 173 parts. No errors in the KiCad rule check |
 | Review | Once against the datasheets, four problems fixed. Pass 1 of the new round is done and pass 2 has started, see below |
-| Placement | Fourth version on 45 x 45 mm, both sides. No errors, board matches schematic, nothing to fix in the Mayfly check |
-| Routing | On hold until the passes below are done |
+| Placement | On 45 x 45 mm, both sides. 62 small parts and test points moved while routing |
+| Routing | Done on 23 December, waiting for review. See "Routing" below |
 | Factory files | Not started |
 | Firmware | Not started |
 
 Do not order boards from this version.
 
-Open `flight-controller.kicad_pro` in KiCad. It was made with KiCad 9.0. Symbols and footprints of our own are in `../library`. Decisions behind the circuit are in `README.md`.
+Open `flight-controller.kicad_pro` in KiCad. It was made with KiCad 9.0 and saved with KiCad 10. Symbols and footprints of our own are in `../library`. Decisions behind the circuit are in `README.md`.
 
 ## How we work now
 
@@ -61,6 +61,23 @@ Still to do in pass 2:
 - [ ] Gyro stock: LCSC only. DigiKey is out of stock until October 2027. Consider buying it early
 - [ ] Confirm the direction of the status LEDs and all plugs against the body
 
+## Fixed and routed, 23 December 2026
+
+- [x] VCAP pins 48 and 73 of the processor joined, as ST asks (AN4938 2.2). Crystal capacitors C41 and C42 changed from 12 to 8 pF
+- [x] Two channels of the GPS plug protection swapped (R45, R46, U14), so the tracks do not cross
+- [x] Direction chosen: the board sits 180 degrees turned in the body, like the motor board. The FRONT arrow points to the USB side
+- [x] 62 parts moved (small parts, test points, D3, U17, L4 and Y1) to make room for tracks. No plug, mounting hole, chip with a sensor in it or converter moved
+- [x] Everything routed, 0 connections left. Copper areas measured for narrow necks, four were found and repaired
+- [x] Plug names, pin 1, polarity, voltage limit, board name and FRONT arrow printed
+- [x] KiCad rules rewritten. The old sensor rule never matched any net name. Each rule is now tested on a good and a broken board
+- [x] KiCad check: no errors, board matches schematic. One warning that matters a little: a USB shell post (J1) is tied to the bottom ground with one bridge instead of two. It also connects to the ground layer. The other warnings are two LED outlines that touch (D4, D5) and two footprints that differ slightly from the library (J1 pads made 0.1 mm shorter, J3)
+- [x] After the first review: CAN pair routed side by side, D3 moved to the corner, gyro capacitors moved to 1 mm from the gyro, ground vias added, 5 V copper widened from 0.60 to 0.75 mm, pin 1 printed at the motor, debug and fan plugs. The first routed version is in `flight-controller-backups/first-routed-2026-12-23.zip`
+- [ ] Review by the owner
+- [ ] Turn the gyro axes in the firmware to match the direction of the board
+- [ ] Try the direction in the body, with the real cables
+- [ ] Compare the layout with AN4938 and the CAN chip data sheet (open lines in `CROSS-CHECK.md`)
+- [ ] Factory files
+
 ## Fan circuit, 20 December 2026
 
 - [x] Five parts added: J10 (pads only), Q2, D7, R63, R64. Nothing else moved
@@ -82,7 +99,7 @@ Still to do in pass 2:
 ## Parts without a JLCPCB number
 
 - All resistors except the 0 ohm links
-- Capacitors: 0.5 pF, 12 pF, 4.7 nF, 470 nF and 2.2 uF
+- Capacitors: 0.5 pF, 4.7 nF, 470 nF and 2.2 uF
 - 2.2 uH inductor, SMAJ18A, USB4105-GF-A, SN74LV1T34DBVR
 - Plugs J6 to J9 and the three status LEDs
 

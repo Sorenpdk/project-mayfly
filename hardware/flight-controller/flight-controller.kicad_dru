@@ -2,7 +2,6 @@
 
 # Mayfly flight controller: our own rules on top of KiCad's normal checks.
 # The antenna rules name two nets after capacitors C59 and C60. Update them if those parts are renumbered.
-
 # KiCad uses the last rule that fits, so the general rules come first and the strict ones after them.
 
 (rule "Vias are at least 0.5 mm with a 0.3 mm hole"
@@ -10,18 +9,27 @@
 	(constraint via_diameter (min 0.5mm))
 	(constraint hole_size (min 0.3mm)))
 
-(rule "Tracks are at least 0.15 mm"
+(rule "Tracks are at least 0.2 mm"
 	(condition "A.Type == 'Track'")
-	(constraint track_width (min 0.15mm)))
+	(constraint track_width (min 0.2mm)))
 
-(rule "Inner layers stay whole: no tracks in ground or 3.3 V"
-	(layer inner)
+(rule "Pads inside the gyro and the CAN chip keep the maker's spacing"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U12') && B.memberOfFootprint('U12')) || (A.memberOfFootprint('U9') && B.memberOfFootprint('U9')))")
+	(constraint clearance (min 0.15mm)))
+
+(rule "Ground layer stays whole: no tracks"
+	(layer "In1.Cu")
 	(condition "A.Type == 'Track'")
+	(constraint disallow track))
+
+(rule "3.3 V layer: no power, radio, USB or crystal tracks"
+	(layer "In2.Cu")
+	(condition "A.Type == 'Track' && (A.NetName == '*+5V*' || A.NetName == '*5V_FLIGHT' || A.NetName == 'VBAT' || A.NetName == 'VBAT_IN' || A.NetName == 'VBUS' || A.NetName == '+3V3A' || A.NetName == '+3V3_*' || A.NetName == '*VCAP_A' || A.NetName == '*-SW)' || A.NetName == '*-CB)' || A.NetName == '*-VIN)' || A.NetName == '*FAN_SW' || A.NetName == 'RF_*' || A.NetName == '*RF_ANT' || A.NetName == '*V_DCC' || A.NetName == '*V_PA' || A.NetName == '*U13-*' || A.NetName == '*C59-Pad1)' || A.NetName == '*C60-Pad1)' || A.NetName == 'USB_D*' || A.NetName == '*J1-D*' || A.NetName == '*OSC_*')")
 	(constraint disallow track))
 
 (rule "Antenna path is 0.32 mm wide"
 	(condition "(A.NetName == '*RF_ANT' || A.NetName == '*C59-Pad1)' || A.NetName == '*C60-Pad1)' || A.NetName == '*RFIO)')")
-	(constraint track_width (min 0.28mm) (opt 0.32mm) (max 0.33mm)))
+	(constraint track_width (min 0.31mm) (opt 0.32mm) (max 0.33mm)))
 
 (rule "Antenna path stays on the top layer"
 	(condition "(A.NetName == '*RF_ANT' || A.NetName == '*C59-Pad1)' || A.NetName == '*C60-Pad1)' || A.NetName == '*RFIO)')")
@@ -36,5 +44,5 @@
 	(constraint disallow via))
 
 (rule "Sensor signals stay 1 mm away from the converters' switching copper"
-	(condition "A.NetName == '*IMU_*' && (B.NetName == '*U1-SW)' || B.NetName == '*U2-SW)' || B.NetName == '*U3-SW)')")
+	(condition "(A.NetName == '*3V3_IMU' || A.NetName == 'GYRO_*' || A.NetName == 'BARO_*') && (B.NetName == '*U1-SW)' || B.NetName == '*U2-SW)' || B.NetName == '*U3-SW)')")
 	(constraint clearance (min 1mm)))

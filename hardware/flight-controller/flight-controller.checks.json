@@ -162,18 +162,18 @@
    "min_width_mm": 1.0
   },
   {
-   "why": "5 V",
+   "why": "5 V tracks to protection chips and feedback only, the main current runs in copper areas (narrowest spots: README, Routing)",
    "nets": [
     "+5V",
     "+5V_VID",
     "5V_FLIGHT"
    ],
-   "min_width_mm": 0.8
+   "min_width_mm": 0.2
   },
   {
    "why": "Sensor and memory bus",
    "nets": [
-    "IMU_SCK",
+    "GYRO_SCK",
     "LOG_SCK",
     "RF_SCK"
    ],

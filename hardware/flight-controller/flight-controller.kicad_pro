@@ -140,7 +140,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.127,
+        "min_clearance": 0.15,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
@@ -152,10 +152,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.2,
-        "min_track_width": 0.127,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.45,
+        "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -263,7 +263,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|1295400|1676400|2745facb-c656-56a3-9dfe-5b5c139d52e6|98fa3245-ae93-5d84-a96a-100d1e30cae0|/ee6c5408-5f1e-55f9-b20e-8985a4921e35/3a597d03-ce8b-52c9-a41e-5745ee3f6dc8|/ee6c5408-5f1e-55f9-b20e-8985a4921e35/3a597d03-ce8b-52c9-a41e-5745ee3f6dc8|/ee6c5408-5f1e-55f9-b20e-8985a4921e35/3a597d03-ce8b-52c9-a41e-5745ee3f6dc8",
+        "ST: both VCAP pins must be tied together (AN4938). One 2.2 uF capacitor at each pin."
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -499,7 +504,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.15,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -512,7 +517,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.5,
         "via_drill": 0.3,
         "wire_width": 6
       }

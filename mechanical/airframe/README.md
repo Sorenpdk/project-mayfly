@@ -104,7 +104,7 @@ The motor board is turned 180 degrees in the body, so its battery pads face the 
 | Motor 3 (J301 to J303) | rear left | front right |
 | Motor 4 (J401 to J403) | front left | rear right |
 
-The firmware must use this table. The plugs to the flight controller now face the tail, while those on the flight controller face the front: the cable goes around the stack, about 12 cm.
+The firmware must use this table. The plugs to the flight controller now face the tail. The flight controller is turned 180 degrees as well, so its motor and CAN plugs also face the tail and both cables are short. Its USB plug then faces the battery bay. The arrow marked FRONT on the flight controller points to the front of the drone.
 
 ## Weight
 

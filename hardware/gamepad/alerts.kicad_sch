@@ -1,1009 +1,4184 @@
-(kicad_sch (version 20230121) (generator eeschema)
-
-  (uuid d82ebf75-9199-5a21-b4ff-7d3269c50198)
-
-  (paper "A3")
-
-  (title_block
-    (title "Lights, buzzer and vibration")
-    (date "2026-12-19")
-    (rev "0.1")
-    (company "Project Mayfly")
-    (comment 1 "First draft, not reviewed. Do not order boards from this version.")
-  )
-
-  (lib_symbols
-    (symbol "Device:R" (pin_numbers hide) (pin_names (offset 0)) (in_bom yes) (on_board yes)
-    (property "Reference" "R" (at 2.032 0 90)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Value" "R" (at 0 0 90)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at -1.778 0 90)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_keywords" "R res resistor" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_description" "Resistor" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "R_*" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (symbol "R_0_1"
-      (rectangle (start -1.016 -2.54) (end 1.016 2.54)
-        (stroke (width 0.254) (type default))
-        (fill (type none))
-      )
-    )
-    (symbol "R_1_1"
-      (pin passive line (at 0 3.81 270) (length 1.27)
-        (name "~" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line (at 0 -3.81 90) (length 1.27)
-        (name "~" (effects (font (size 1.27 1.27))))
-        (number "2" (effects (font (size 1.27 1.27))))
-      )
-    )
-  )
-    (symbol "mayfly:LTST-C195KGJRKT" (in_bom yes) (on_board yes)
-    (property "Reference" "D" (at -5.08 7.62 0) (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Value" "LTST-C195KGJRKT" (at -5.08 5.842 0) (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Footprint" "" (at -5.08 0 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-    (property "Datasheet" "" (at -5.08 0 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-    (property "ki_description" "Green and red LED, anodes 1 (green) and 2 (red), cathodes 3 and 4" (at -5.08 0 0) (effects (font (size 1.27 1.27)) (justify left) hide))
-    (symbol "LTST-C195KGJRKT_0_1" (rectangle (start -5.08 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
-    (symbol "LTST-C195KGJRKT_1_1"
-      (pin passive line (at -7.62 2.54 0) (length 2.54) (name "GA" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
-      (pin passive line (at 7.62 2.54 180) (length 2.54) (name "GK" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
-      (pin passive line (at -7.62 -2.54 0) (length 2.54) (name "RA" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
-      (pin passive line (at 7.62 -2.54 180) (length 2.54) (name "RK" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
-    )
-  )
-    (symbol "power:GND" (power) (pin_names (offset 0)) (in_bom yes) (on_board yes)
-    (property "Reference" "#PWR" (at 0 -6.35 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "GND" (at 0 -3.81 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_keywords" "global power" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (symbol "GND_0_1"
-      (polyline
-        (pts
-          (xy 0 0)
-          (xy 0 -1.27)
-          (xy 1.27 -1.27)
-          (xy 0 -2.54)
-          (xy -1.27 -1.27)
-          (xy 0 -1.27)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-    )
-    (symbol "GND_1_1"
-      (pin power_in line (at 0 0 270) (length 0) hide
-        (name "GND" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
-      )
-    )
-  )
-    (symbol "power:+3V3" (power) (pin_names (offset 0)) (in_bom yes) (on_board yes)
-    (property "Reference" "#PWR" (at 0 -3.81 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "+3V3" (at 0 3.556 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_keywords" "global power" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_description" "Power symbol creates a global label with name \"+3V3\"" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (symbol "+3V3_0_1"
-      (polyline
-        (pts
-          (xy -0.762 1.27)
-          (xy 0 2.54)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0 0)
-          (xy 0 2.54)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0 2.54)
-          (xy 0.762 1.27)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-    )
-    (symbol "+3V3_1_1"
-      (pin power_in line (at 0 0 90) (length 0) hide
-        (name "+3V3" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
-      )
-    )
-  )
-    (symbol "Connector_Generic:Conn_01x02" (pin_names (offset 1.016) hide) (in_bom yes) (on_board yes)
-    (property "Reference" "J" (at 0 2.54 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Value" "Conn_01x02" (at 0 -5.08 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_keywords" "connector" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "Connector*:*_1x??_*" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (symbol "Conn_01x02_1_1"
-      (rectangle (start -1.27 -2.413) (end 0 -2.667)
-        (stroke (width 0.1524) (type default))
-        (fill (type none))
-      )
-      (rectangle (start -1.27 0.127) (end 0 -0.127)
-        (stroke (width 0.1524) (type default))
-        (fill (type none))
-      )
-      (rectangle (start -1.27 1.27) (end 1.27 -3.81)
-        (stroke (width 0.254) (type default))
-        (fill (type background))
-      )
-      (pin passive line (at -5.08 0 0) (length 3.81)
-        (name "Pin_1" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line (at -5.08 -2.54 0) (length 3.81)
-        (name "Pin_2" (effects (font (size 1.27 1.27))))
-        (number "2" (effects (font (size 1.27 1.27))))
-      )
-    )
-  )
-    (symbol "Device:D_Schottky" (pin_numbers hide) (pin_names (offset 1.016) hide) (in_bom yes) (on_board yes)
-    (property "Reference" "D" (at 0 2.54 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Value" "D_Schottky" (at 0 -2.54 0)
-      (effects (font (size 1.27 1.27)))
-    )
-    (property "Footprint" "" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_keywords" "diode Schottky" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_description" "Schottky diode" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (symbol "D_Schottky_0_1"
-      (polyline
-        (pts
-          (xy 1.27 0)
-          (xy -1.27 0)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 1.27 1.27)
-          (xy 1.27 -1.27)
-          (xy -1.27 0)
-          (xy 1.27 1.27)
-        )
-        (stroke (width 0.254) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -1.905 0.635)
-          (xy -1.905 1.27)
-          (xy -1.27 1.27)
-          (xy -1.27 -1.27)
-          (xy -0.635 -1.27)
-          (xy -0.635 -0.635)
-        )
-        (stroke (width 0.254) (type default))
-        (fill (type none))
-      )
-    )
-    (symbol "D_Schottky_1_1"
-      (pin passive line (at -3.81 0 0) (length 2.54)
-        (name "K" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line (at 3.81 0 180) (length 2.54)
-        (name "A" (effects (font (size 1.27 1.27))))
-        (number "2" (effects (font (size 1.27 1.27))))
-      )
-    )
-  )
-    (symbol "Transistor_FET:AO3400A" (pin_names hide) (in_bom yes) (on_board yes)
-    (property "Reference" "Q" (at 5.08 1.905 0)
-      (effects (font (size 1.27 1.27)) (justify left))
-    )
-    (property "Value" "AO3400A" (at 5.08 0 0)
-      (effects (font (size 1.27 1.27)) (justify left))
-    )
-    (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 5.08 -1.905 0)
-      (effects (font (size 1.27 1.27) italic) (justify left) hide)
-    )
-    (property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf" (at 5.08 -3.81 0)
-      (effects (font (size 1.27 1.27)) (justify left) hide)
-    )
-    (property "ki_keywords" "N-Channel MOSFET" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "SOT?23*" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (symbol "AO3400A_0_1"
-      (polyline
-        (pts
-          (xy 0.254 0)
-          (xy -2.54 0)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0.254 1.905)
-          (xy 0.254 -1.905)
-        )
-        (stroke (width 0.254) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0.762 -1.27)
-          (xy 0.762 -2.286)
-        )
-        (stroke (width 0.254) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0.762 0.508)
-          (xy 0.762 -0.508)
-        )
-        (stroke (width 0.254) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0.762 2.286)
-          (xy 0.762 1.27)
-        )
-        (stroke (width 0.254) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 2.54 2.54)
-          (xy 2.54 1.778)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 2.54 -2.54)
-          (xy 2.54 0)
-          (xy 0.762 0)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0.762 -1.778)
-          (xy 3.302 -1.778)
-          (xy 3.302 1.778)
-          (xy 0.762 1.778)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 1.016 0)
-          (xy 2.032 0.381)
-          (xy 2.032 -0.381)
-          (xy 1.016 0)
-        )
-        (stroke (width 0) (type default))
-        (fill (type outline))
-      )
-      (polyline
-        (pts
-          (xy 2.794 0.508)
-          (xy 2.921 0.381)
-          (xy 3.683 0.381)
-          (xy 3.81 0.254)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 3.302 0.381)
-          (xy 2.921 -0.254)
-          (xy 3.683 -0.254)
-          (xy 3.302 0.381)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (circle (center 1.651 0) (radius 2.794)
-        (stroke (width 0.254) (type default))
-        (fill (type none))
-      )
-      (circle (center 2.54 -1.778) (radius 0.254)
-        (stroke (width 0) (type default))
-        (fill (type outline))
-      )
-      (circle (center 2.54 1.778) (radius 0.254)
-        (stroke (width 0) (type default))
-        (fill (type outline))
-      )
-    )
-    (symbol "AO3400A_1_1"
-      (pin input line (at -5.08 0 0) (length 2.54)
-        (name "G" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line (at 2.54 -5.08 90) (length 2.54)
-        (name "S" (effects (font (size 1.27 1.27))))
-        (number "2" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line (at 2.54 5.08 270) (length 2.54)
-        (name "D" (effects (font (size 1.27 1.27))))
-        (number "3" (effects (font (size 1.27 1.27))))
-      )
-    )
-  )
-    (symbol "Device:Buzzer" (pin_names (offset 0.0254) hide) (in_bom yes) (on_board yes)
-    (property "Reference" "BZ" (at 3.81 1.27 0)
-      (effects (font (size 1.27 1.27)) (justify left))
-    )
-    (property "Value" "Buzzer" (at 3.81 -1.27 0)
-      (effects (font (size 1.27 1.27)) (justify left))
-    )
-    (property "Footprint" "" (at -0.635 2.54 90)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at -0.635 2.54 90)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_keywords" "quartz resonator ceramic" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_description" "Buzzer, polarized" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "ki_fp_filters" "*Buzzer*" (at 0 0 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (symbol "Buzzer_0_1"
-      (arc (start 0 -3.175) (mid 3.1612 0) (end 0 3.175)
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -1.651 1.905)
-          (xy -1.143 1.905)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy -1.397 2.159)
-          (xy -1.397 1.651)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-      (polyline
-        (pts
-          (xy 0 3.175)
-          (xy 0 -3.175)
-        )
-        (stroke (width 0) (type default))
-        (fill (type none))
-      )
-    )
-    (symbol "Buzzer_1_1"
-      (pin passive line (at -2.54 2.54 0) (length 2.54)
-        (name "+" (effects (font (size 1.27 1.27))))
-        (number "1" (effects (font (size 1.27 1.27))))
-      )
-      (pin passive line (at -2.54 -2.54 0) (length 2.54)
-        (name "-" (effects (font (size 1.27 1.27))))
-        (number "2" (effects (font (size 1.27 1.27))))
-      )
-    )
-  )
-  )
-
-  (junction (at 83.82 165.1) (diameter 0) (color 0 0 0 0) (uuid c5c04ade-c149-5f51-8075-321903f46fcc))
-  (junction (at 104.14 43.18) (diameter 0) (color 0 0 0 0) (uuid 6d91d278-d4b7-5c5e-8267-54b5f31203e8))
-  (junction (at 104.14 63.5) (diameter 0) (color 0 0 0 0) (uuid a765cd4a-9390-51d2-812c-7db74a5f3ad3))
-  (junction (at 104.14 83.82) (diameter 0) (color 0 0 0 0) (uuid b642bd4a-7fd5-5f29-8607-513cdd1d80bf))
-  (junction (at 109.22 139.7) (diameter 0) (color 0 0 0 0) (uuid dd8da218-d391-58e1-add0-cf7baf98bb9d))
-  (junction (at 109.22 152.4) (diameter 0) (color 0 0 0 0) (uuid e61fa698-b0a4-5897-b233-58d9cb756833))
-  (wire (pts (xy 43.18 38.1) (xy 54.61 38.1))
-    (stroke (width 0) (type default)) (uuid cc87fd7b-a97d-5ab3-aeb2-836fc5a4c970))
-  (wire (pts (xy 62.23 38.1) (xy 81.28 38.1))
-    (stroke (width 0) (type default)) (uuid 75c1bdeb-7501-5b6e-9ce1-37a789898e65))
-  (wire (pts (xy 43.18 43.18) (xy 54.61 43.18))
-    (stroke (width 0) (type default)) (uuid 23fc0acf-cb97-5dc5-8d86-357dd0c00661))
-  (wire (pts (xy 62.23 43.18) (xy 81.28 43.18))
-    (stroke (width 0) (type default)) (uuid d0bffedb-ee8f-5281-9318-6dc7fa310759))
-  (wire (pts (xy 96.52 38.1) (xy 104.14 38.1))
-    (stroke (width 0) (type default)) (uuid dbdd6dc3-d8e5-51df-89dd-5c501534f55d))
-  (wire (pts (xy 104.14 38.1) (xy 104.14 43.18))
-    (stroke (width 0) (type default)) (uuid 85396502-4974-53ae-936f-f7d5a6321652))
-  (wire (pts (xy 96.52 43.18) (xy 104.14 43.18))
-    (stroke (width 0) (type default)) (uuid 27c3d739-5f2e-597a-afe2-c0f7f67fb8fb))
-  (wire (pts (xy 43.18 58.42) (xy 54.61 58.42))
-    (stroke (width 0) (type default)) (uuid 857edf0e-9828-5f63-8800-00c8a5be9fb2))
-  (wire (pts (xy 62.23 58.42) (xy 81.28 58.42))
-    (stroke (width 0) (type default)) (uuid 46454470-9d89-5328-af97-e721fe33bbf3))
-  (wire (pts (xy 43.18 63.5) (xy 54.61 63.5))
-    (stroke (width 0) (type default)) (uuid 31a13653-6561-5187-837f-ed2e9368a836))
-  (wire (pts (xy 62.23 63.5) (xy 81.28 63.5))
-    (stroke (width 0) (type default)) (uuid dedb3f81-4b84-5ce3-84fa-37f81f5b0dc5))
-  (wire (pts (xy 96.52 58.42) (xy 104.14 58.42))
-    (stroke (width 0) (type default)) (uuid b32e93ec-6554-5dff-a372-c514ba7ab883))
-  (wire (pts (xy 104.14 58.42) (xy 104.14 63.5))
-    (stroke (width 0) (type default)) (uuid 2e236a1a-d778-5730-9330-0a3d1e2420ad))
-  (wire (pts (xy 96.52 63.5) (xy 104.14 63.5))
-    (stroke (width 0) (type default)) (uuid 676c5f49-9aa0-5b4c-affa-15346b3e8922))
-  (wire (pts (xy 43.18 78.74) (xy 54.61 78.74))
-    (stroke (width 0) (type default)) (uuid 5666bb9c-7dfb-570e-9c3c-b00e84248747))
-  (wire (pts (xy 62.23 78.74) (xy 81.28 78.74))
-    (stroke (width 0) (type default)) (uuid ab02f373-56a5-5cc5-aef8-686b9e6a1365))
-  (wire (pts (xy 43.18 83.82) (xy 54.61 83.82))
-    (stroke (width 0) (type default)) (uuid 029ea3ea-5e72-51a5-8975-c5dc49c7217a))
-  (wire (pts (xy 62.23 83.82) (xy 81.28 83.82))
-    (stroke (width 0) (type default)) (uuid c025594f-a029-55da-8f49-c8cd380f6da2))
-  (wire (pts (xy 96.52 78.74) (xy 104.14 78.74))
-    (stroke (width 0) (type default)) (uuid 7463ec8c-7e67-5164-acde-fd4ada83f086))
-  (wire (pts (xy 104.14 78.74) (xy 104.14 83.82))
-    (stroke (width 0) (type default)) (uuid ec2c3fe7-96c3-5645-a2ed-feffea996e40))
-  (wire (pts (xy 96.52 83.82) (xy 104.14 83.82))
-    (stroke (width 0) (type default)) (uuid 538df2c7-c94a-584b-9078-454674ea5aff))
-  (wire (pts (xy 109.22 134.62) (xy 109.22 139.7))
-    (stroke (width 0) (type default)) (uuid e736750a-5e28-5dec-9467-81c14876c7c3))
-  (wire (pts (xy 109.22 139.7) (xy 139.7 139.7))
-    (stroke (width 0) (type default)) (uuid 58f5bace-7cc5-5238-9132-ec0acfd4bdf3))
-  (wire (pts (xy 139.7 142.24) (xy 139.7 152.4))
-    (stroke (width 0) (type default)) (uuid dc70dd14-d5c1-5819-8b91-c66f101fccc0))
-  (wire (pts (xy 139.7 152.4) (xy 109.22 152.4))
-    (stroke (width 0) (type default)) (uuid b45dfeef-51f5-59cb-9376-4cb28ce43432))
-  (wire (pts (xy 109.22 139.7) (xy 109.22 142.24))
-    (stroke (width 0) (type default)) (uuid deee12f8-0a46-522a-950b-dcaed6d5b584))
-  (wire (pts (xy 109.22 149.86) (xy 109.22 152.4))
-    (stroke (width 0) (type default)) (uuid aa62398c-d4ce-5ae3-a08e-5a8d55f9a7c1))
-  (wire (pts (xy 109.22 152.4) (xy 109.22 160.02))
-    (stroke (width 0) (type default)) (uuid 72032359-c8c5-5317-ac0a-1f373992a12c))
-  (wire (pts (xy 101.6 165.1) (xy 83.82 165.1))
-    (stroke (width 0) (type default)) (uuid 165d89d2-92e6-57c6-a33e-5b914f88c270))
-  (wire (pts (xy 83.82 165.1) (xy 68.58 165.1))
-    (stroke (width 0) (type default)) (uuid c23419f1-07b3-579f-85b2-11f51c741527))
-  (wire (pts (xy 246.38 144.78) (xy 257.81 144.78))
-    (stroke (width 0) (type default)) (uuid c84171f9-774c-59f6-89a2-590999064854))
-  (wire (pts (xy 265.43 144.78) (xy 287.02 144.78))
-    (stroke (width 0) (type default)) (uuid 08c8450d-b36e-54a1-b4f2-44b7eff63282))
-  (wire (pts (xy 246.38 154.94) (xy 257.81 154.94))
-    (stroke (width 0) (type default)) (uuid 2b4b5c72-55a2-5cbd-aab5-e2abf04dcd9a))
-  (wire (pts (xy 265.43 154.94) (xy 276.86 154.94))
-    (stroke (width 0) (type default)) (uuid da532faa-c9b2-5a0e-a15f-fa62d4c15aee))
-  (wire (pts (xy 276.86 154.94) (xy 276.86 149.86))
-    (stroke (width 0) (type default)) (uuid 38ec8d4b-dae0-54cd-b5fa-47d4388a25f8))
-  (wire (pts (xy 276.86 149.86) (xy 287.02 149.86))
-    (stroke (width 0) (type default)) (uuid 29414c28-5a89-5ce5-8446-815dccaeb782))
-
-  (rectangle (start 15.24 17.78) (end 203.2 109.22)
-    (stroke (width 0.15) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid 4d6369bc-3c41-5130-bef8-31e79212e77d))
-  (text "Status lights: green and red, about 3 mA each" (at 16.764 19.05 0)
-    (effects (font (size 2 2) bold) (justify left top))
-    (uuid f351f818-f54a-56cc-a7f9-adbd03825c17))
-  (global_label "LED1_G" (shape input) (at 43.18 38.1 180)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid 5e36a7ed-ef83-50ab-adde-6b0cda106d94))
-  (symbol (lib_id "Device:R") (at 58.42 38.1 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 7fb7bd82-3ab5-533d-bbb3-a1c403d88e3e)
-    (property "Reference" "R48" (at 51.816 36.068 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Value" "470" (at 64.516 36.068 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 58.42 38.1 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 58.42 38.1 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "RC0603FR-07470RL" (at 58.42 38.1 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C114669" (at 58.42 38.1 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid a335e53e-3216-5278-b9eb-6740f1bf71d8))
-    (pin "2" (uuid 8d0002d3-e0d1-5743-aab1-cf6745bfa69b))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "R48") (unit 1))))
-  )
-  (global_label "LED1_R" (shape input) (at 43.18 43.18 180)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid b89fa005-45b4-54a3-9972-7462e4f28d7e))
-  (symbol (lib_id "Device:R") (at 58.42 43.18 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 22cf598c-c19c-5ce0-b42f-6ace485b2086)
-    (property "Reference" "R49" (at 51.816 45.466 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Value" "470" (at 64.516 45.466 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 58.42 43.18 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 58.42 43.18 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "RC0603FR-07470RL" (at 58.42 43.18 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C114669" (at 58.42 43.18 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid a0dad4fb-528d-5708-a245-3264a996e078))
-    (pin "2" (uuid a5022986-fa3b-5f97-a635-0aa0410290b8))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "R49") (unit 1))))
-  )
-  (symbol (lib_id "mayfly:LTST-C195KGJRKT") (at 88.9 40.64 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 6e3279a4-5470-58c3-8cf3-2f2396c8e1a6)
-    (property "Reference" "D4" (at 83.82 34.036 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Value" "LTST-C195KGJRKT" (at 83.82 47.498 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Footprint" "mayfly:LED_LiteOn_LTST-C195" (at 88.9 40.64 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 88.9 40.64 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "LTST-C195KGJRKT" (at 88.9 40.64 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C125104" (at 88.9 40.64 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 72dcab7a-daf2-5443-8fa2-5b7cbe231d1c))
-    (pin "3" (uuid 3efaff8a-8bb5-5eda-a6fd-cd793eb75f8a))
-    (pin "2" (uuid 1c8d2af2-8104-5e0e-aa91-106653cac1c9))
-    (pin "4" (uuid a74edfac-e56e-5e2d-9aa3-a158c767262a))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "D4") (unit 1))))
-  )
-  (symbol (lib_id "power:GND") (at 104.14 43.18 0) (unit 1)
-    (in_bom no) (on_board yes) (dnp no)
-    (uuid 2d3cf029-2694-5898-89f0-ef1a28a3cdef)
-    (property "Reference" "#PWR106" (at 106.934 41.91 0)
-      (effects (font (size 1.27 1.27)) (justify left) hide))
-    (property "Value" "GND" (at 104.14 46.99 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Footprint" "" (at 104.14 43.18 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 104.14 43.18 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 3898cbc8-8219-5c3e-9e10-fb4131269cef))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "#PWR106") (unit 1))))
-  )
-  (global_label "LED2_G" (shape input) (at 43.18 58.42 180)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid 0bb17abd-b7e1-5b97-bb5e-16397894f662))
-  (symbol (lib_id "Device:R") (at 58.42 58.42 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 7a5c3670-b746-5831-abb8-0d7f81caa9c4)
-    (property "Reference" "R50" (at 51.816 56.388 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Value" "470" (at 64.516 56.388 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 58.42 58.42 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 58.42 58.42 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "RC0603FR-07470RL" (at 58.42 58.42 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C114669" (at 58.42 58.42 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 9b7d59cc-1c9e-5e56-aae4-a44b3e385730))
-    (pin "2" (uuid 856e4291-b1ba-55d4-a1a1-1c981529a5c9))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "R50") (unit 1))))
-  )
-  (global_label "LED2_R" (shape input) (at 43.18 63.5 180)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid d51c05c4-e6aa-58c0-8867-07c56fabbb5f))
-  (symbol (lib_id "Device:R") (at 58.42 63.5 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 27d0973a-d841-5560-84e9-db0abd93ee42)
-    (property "Reference" "R51" (at 51.816 65.786 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Value" "470" (at 64.516 65.786 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 58.42 63.5 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 58.42 63.5 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "RC0603FR-07470RL" (at 58.42 63.5 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C114669" (at 58.42 63.5 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid a420c478-ed44-5063-88ad-e31a80ed89b6))
-    (pin "2" (uuid 00a4332b-32e7-5a11-81f5-aab659346a79))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "R51") (unit 1))))
-  )
-  (symbol (lib_id "mayfly:LTST-C195KGJRKT") (at 88.9 60.96 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 1c51d75f-1606-520b-89b7-75c3eabb2994)
-    (property "Reference" "D5" (at 83.82 54.356 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Value" "LTST-C195KGJRKT" (at 83.82 67.818 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Footprint" "mayfly:LED_LiteOn_LTST-C195" (at 88.9 60.96 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 88.9 60.96 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "LTST-C195KGJRKT" (at 88.9 60.96 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C125104" (at 88.9 60.96 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 8e74fc56-abef-5fec-8381-873150b638d4))
-    (pin "3" (uuid e641856d-ac21-5697-84ae-c4d163cfbb04))
-    (pin "2" (uuid 2d1f2a51-4f1e-542e-b5df-71f5d7083324))
-    (pin "4" (uuid 836df6c4-8d39-532c-b7fe-b3d6f87b5b44))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "D5") (unit 1))))
-  )
-  (symbol (lib_id "power:GND") (at 104.14 63.5 0) (unit 1)
-    (in_bom no) (on_board yes) (dnp no)
-    (uuid 34513e65-666a-5849-b986-3f9f067fc59d)
-    (property "Reference" "#PWR107" (at 106.934 62.23 0)
-      (effects (font (size 1.27 1.27)) (justify left) hide))
-    (property "Value" "GND" (at 104.14 67.31 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Footprint" "" (at 104.14 63.5 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 104.14 63.5 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 40c2f500-7595-5ead-8eb4-c804aad921a2))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "#PWR107") (unit 1))))
-  )
-  (global_label "LED3_G" (shape input) (at 43.18 78.74 180)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid 13381b30-32ae-5d05-a83a-d0b6d96abd75))
-  (symbol (lib_id "Device:R") (at 58.42 78.74 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid cbaac723-3042-54f0-a5b4-9b69507610bf)
-    (property "Reference" "R52" (at 51.816 76.708 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Value" "470" (at 64.516 76.708 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 58.42 78.74 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 58.42 78.74 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "RC0603FR-07470RL" (at 58.42 78.74 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C114669" (at 58.42 78.74 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid e53194ed-8ed8-5481-8878-9db94f6a95d9))
-    (pin "2" (uuid 939a5e50-b3f1-57f2-a24d-03d2c60701df))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "R52") (unit 1))))
-  )
-  (global_label "LED3_R" (shape input) (at 43.18 83.82 180)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid f23460e6-bf90-59d7-9e76-b48198566975))
-  (symbol (lib_id "Device:R") (at 58.42 83.82 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid d132df2a-ef92-5e03-b05c-3ee7e49a19cd)
-    (property "Reference" "R53" (at 51.816 86.106 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Value" "470" (at 64.516 86.106 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 58.42 83.82 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 58.42 83.82 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "RC0603FR-07470RL" (at 58.42 83.82 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C114669" (at 58.42 83.82 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 19ba46fb-41f9-5e6d-9579-293489765760))
-    (pin "2" (uuid 24812e4f-6427-5152-a374-2838536af62b))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "R53") (unit 1))))
-  )
-  (symbol (lib_id "mayfly:LTST-C195KGJRKT") (at 88.9 81.28 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 3a6cae45-1bbe-5509-936c-21e4a8df3027)
-    (property "Reference" "D6" (at 83.82 74.676 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Value" "LTST-C195KGJRKT" (at 83.82 88.138 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Footprint" "mayfly:LED_LiteOn_LTST-C195" (at 88.9 81.28 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 88.9 81.28 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "LTST-C195KGJRKT" (at 88.9 81.28 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C125104" (at 88.9 81.28 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid a5d5be11-1fbb-5a76-a3c6-3419de09b32e))
-    (pin "3" (uuid 4a0e547a-a598-5ad2-8604-ac516fbd9d81))
-    (pin "2" (uuid a8123321-77f4-5c34-bed8-f3e7d088452d))
-    (pin "4" (uuid 070ee1cd-574f-56bf-aa16-b37d69651645))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "D6") (unit 1))))
-  )
-  (symbol (lib_id "power:GND") (at 104.14 83.82 0) (unit 1)
-    (in_bom no) (on_board yes) (dnp no)
-    (uuid 83170402-cbc5-5f66-89f9-49375a3bb090)
-    (property "Reference" "#PWR108" (at 106.934 82.55 0)
-      (effects (font (size 1.27 1.27)) (justify left) hide))
-    (property "Value" "GND" (at 104.14 87.63 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Footprint" "" (at 104.14 83.82 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 104.14 83.82 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 6982af3d-1130-56c2-a72a-44c397095c86))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "#PWR108") (unit 1))))
-  )
-  (text "Pins 1 and 2 are the\nanodes, 3 and 4 the\ncathodes, according\nto LCSC." (at 119.38 38.1 0)
-    (effects (font (size 1.5 1.5)) (justify left top))
-    (uuid 37ef8575-41be-52a3-8c5c-776096475dd1))
-  (rectangle (start 15.24 116.84) (end 210.82 200.66)
-    (stroke (width 0.15) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid 427072e0-1f16-593a-834f-569d856d0a4a))
-  (text "Vibration motor" (at 16.764 118.11 0)
-    (effects (font (size 2 2) bold) (justify left top))
-    (uuid 1bd98344-4810-5fb1-92f2-1010a2b5041b))
-  (symbol (lib_id "power:+3V3") (at 109.22 134.62 0) (unit 1)
-    (in_bom no) (on_board yes) (dnp no)
-    (uuid bf96a497-e944-5904-9d6a-dde3f6ecce6b)
-    (property "Reference" "#PWR109" (at 112.014 133.35 0)
-      (effects (font (size 1.27 1.27)) (justify left) hide))
-    (property "Value" "+3V3" (at 109.22 131.064 0)
-      (effects (font (size 1.27 1.27))))
-    (property "Footprint" "" (at 109.22 134.62 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 109.22 134.62 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 8d7854a2-4087-5eb3-93f1-d98524558566))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "#PWR109") (unit 1))))
-  )
-  (symbol (lib_id "Connector_Generic:Conn_01x02") (at 144.78 139.7 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 0285e6d5-bacb-5fe8-93d1-8e99dcacc706)
-    (property "Reference" "J7" (at 148.336 138.176 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Value" "VIBRATION" (at 148.336 140.462 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Footprint" "Connector_JST:JST_ZH_B2B-ZR_1x02_P1.50mm_Vertical" (at 144.78 139.7 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 144.78 139.7 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "B2B-ZR(LF)(SN)" (at 144.78 139.7 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "" (at 144.78 139.7 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Note" "To Vybronics VC1030B028F. JST ZH on purpose: the arm switch uses JST PH, so the two cannot be swapped" (at 144.78 139.7 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid a3257bd6-f273-5327-8e84-f6e2605bead3))
-    (pin "2" (uuid 56198094-e00e-5456-b9b3-4586266ccafb))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "J7") (unit 1))))
-  )
-  (symbol (lib_id "Device:D_Schottky") (at 109.22 146.05 270) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid f248782b-3673-5d7a-8ed3-131b5e5fc1e0)
-    (property "Reference" "D7" (at 106.426 144.78 90)
-      (effects (font (size 1.27 1.27)) (justify right)))
-    (property "Value" "B5819W" (at 106.426 147.32 90)
-      (effects (font (size 1.27 1.27)) (justify right)))
-    (property "Footprint" "Diode_SMD:D_SOD-123" (at 109.22 146.05 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 109.22 146.05 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "B5819W" (at 109.22 146.05 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C64885" (at 109.22 146.05 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 7d6e4b20-8277-54e4-8ae9-cef12b337305))
-    (pin "2" (uuid b5d44bbc-b18f-594a-8d10-9c360932f708))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "D7") (unit 1))))
-  )
-  (symbol (lib_id "Transistor_FET:AO3400A") (at 106.68 165.1 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid dbde8163-f9cb-560e-a783-3193009a312f)
-    (property "Reference" "Q2" (at 112.268 164.338 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Value" "AO3400A" (at 112.268 166.624 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 106.68 165.1 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 106.68 165.1 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "AO3400A" (at 106.68 165.1 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C20917" (at 106.68 165.1 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 93587125-4860-571b-aaf7-a6ddcf04de37))
-    (pin "2" (uuid 5826d32b-59c3-522e-87b3-50f1985c6bc5))
-    (pin "3" (uuid 1ac6a972-6cf3-5d62-8b75-c95775a83eaf))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "Q2") (unit 1))))
-  )
-  (symbol (lib_id "power:GND") (at 109.22 170.18 0) (unit 1)
-    (in_bom no) (on_board yes) (dnp no)
-    (uuid 2842ad1f-50f7-5ffa-b04f-4ce116e68f8c)
-    (property "Reference" "#PWR110" (at 112.014 168.91 0)
-      (effects (font (size 1.27 1.27)) (justify left) hide))
-    (property "Value" "GND" (at 109.22 173.99 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Footprint" "" (at 109.22 170.18 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 109.22 170.18 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid e994e66d-742d-5d47-81cf-7bbacba16d42))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "#PWR110") (unit 1))))
-  )
-  (global_label "VIBRATION" (shape input) (at 68.58 165.1 180)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid 784807e9-2ffe-5031-9624-172ab02e09fc))
-  (symbol (lib_id "Device:R") (at 83.82 168.91 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 94c7278a-c733-5510-849c-eddfe16f9961)
-    (property "Reference" "R54" (at 86.614 167.64 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Value" "100k" (at 86.614 170.18 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 83.82 168.91 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 83.82 168.91 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "RC0603FR-07100KL" (at 83.82 168.91 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C14675" (at 83.82 168.91 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 433d3c60-462c-593f-a785-0e9fba372cda))
-    (pin "2" (uuid 781f3ce7-7b76-5687-889b-ede50411e1e1))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "R54") (unit 1))))
-  )
-  (symbol (lib_id "power:GND") (at 83.82 172.72 0) (unit 1)
-    (in_bom no) (on_board yes) (dnp no)
-    (uuid 9a92e6be-e80a-5333-b660-7a9833d44c8b)
-    (property "Reference" "#PWR111" (at 86.614 171.45 0)
-      (effects (font (size 1.27 1.27)) (justify left) hide))
-    (property "Value" "GND" (at 83.82 176.53 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Footprint" "" (at 83.82 172.72 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 83.82 172.72 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 50e465f6-289e-51b1-9da0-68dd14a769d2))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "#PWR111") (unit 1))))
-  )
-  (rectangle (start 218.44 116.84) (end 406.4 200.66)
-    (stroke (width 0.15) (type dash) (color 120 120 120 1)) (fill (type none)) (uuid f6c4ed28-2651-567f-b335-c07ae72921b3))
-  (text "Buzzer" (at 219.964 118.11 0)
-    (effects (font (size 2 2) bold) (justify left top))
-    (uuid 4f1d7fe9-ed24-52f0-8b2e-c986e9da17ce))
-  (global_label "BUZZER_A" (shape input) (at 246.38 144.78 180)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid 72cf4eb5-c327-5f72-bffc-c444ee7d924f))
-  (symbol (lib_id "Device:R") (at 261.62 144.78 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid b527bb62-a990-5854-833b-0a4444547009)
-    (property "Reference" "R55" (at 261.62 141.986 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Value" "220" (at 261.62 147.574 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 261.62 144.78 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 261.62 144.78 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "RC0603FR-07220RL" (at 261.62 144.78 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C107696" (at 261.62 144.78 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 1dc5b69c-183b-50c6-bbfc-9d18a1998425))
-    (pin "2" (uuid 28977fc4-376a-535d-8ab9-85790a4dd73f))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "R55") (unit 1))))
-  )
-  (global_label "BUZZER_B" (shape input) (at 246.38 154.94 180)
-    (effects (font (size 1.27 1.27)) (justify right))
-    (uuid 75a756f5-fdae-5657-a8f3-a925ecb92dec))
-  (symbol (lib_id "Device:R") (at 261.62 154.94 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 2a163e31-e866-5b55-842b-9e4c0908c46a)
-    (property "Reference" "R56" (at 261.62 152.146 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Value" "220" (at 261.62 157.734 90)
-      (effects (font (size 1.27 1.27))))
-    (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 261.62 154.94 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 261.62 154.94 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "RC0603FR-07220RL" (at 261.62 154.94 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "C107696" (at 261.62 154.94 90)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid 7ad3415b-e4e0-56be-81da-47b1a319720f))
-    (pin "2" (uuid f9fd062f-e3ee-593f-a9e9-4f78f3d4f9c4))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "R56") (unit 1))))
-  )
-  (symbol (lib_id "Device:Buzzer") (at 289.56 147.32 0) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 09a891d7-7940-57f6-ab74-948f12c8a6d9)
-    (property "Reference" "BZ1" (at 295.656 145.796 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Value" "PS1240P02BT" (at 295.656 148.336 0)
-      (effects (font (size 1.27 1.27)) (justify left)))
-    (property "Footprint" "Buzzer_Beeper:Buzzer_TDK_PS1240P02BT_D12.2mm_H6.5mm" (at 289.56 147.32 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "Datasheet" "~" (at 289.56 147.32 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "MPN" "PS1240P02BT" (at 289.56 147.32 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (property "LCSC" "" (at 289.56 147.32 0)
-      (effects (font (size 1.27 1.27)) hide))
-    (pin "1" (uuid b25860cf-869d-5298-a6cd-8a4b6ca76f8f))
-    (pin "2" (uuid 82187656-64b7-52e4-aa90-491467d69c52))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106" (reference "BZ1") (unit 1))))
-  )
-  (text "Two opposite timer outputs double the voltage across the buzzer." (at 223.52 175.26 0)
-    (effects (font (size 1.5 1.5)) (justify left top))
-    (uuid f7300cdc-14ae-5057-a7c1-7a8c528241d3))
-
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d82ebf75-9199-5a21-b4ff-7d3269c50198")
+	(paper "A3")
+	(title_block
+		(title "Lights, buzzer and vibration")
+		(date "2026-12-19")
+		(rev "0.1")
+		(company "Project Mayfly")
+		(comment 1 "First draft, not reviewed. Do not order boards from this version.")
+	)
+	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Buzzer"
+			(pin_names
+				(offset 0.0254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BZ"
+				(at 3.81 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Buzzer"
+				(at 3.81 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at -0.635 2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -0.635 2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Buzzer, polarized"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz resonator ceramic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Buzzer*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Buzzer_0_1"
+				(polyline
+					(pts
+						(xy -1.651 1.905) (xy -1.143 1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.397 2.159) (xy -1.397 1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 3.175)
+					(mid 3.1612 0)
+					(end 0 -3.175)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.175) (xy 0 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Buzzer_1_1"
+				(pin passive line
+					(at -2.54 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:AO3400A"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AO3400A"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "N-Channel MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AO3400A_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "AO3400A_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "mayfly:LTST-C195KGJRKT"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -5.08 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "LTST-C195KGJRKT"
+				(at -5.08 5.842 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at -5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" ""
+				(at -5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "Green and red LED, anodes 1 (green) and 2 (red), cathodes 3 and 4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LTST-C195KGJRKT_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LTST-C195KGJRKT_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "GA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "RA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "GK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "RK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 15.24 116.84)
+		(end 210.82 200.66)
+		(stroke
+			(width 0.15)
+			(type dash)
+			(color 120 120 120 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "427072e0-1f16-593a-834f-569d856d0a4a")
+	)
+	(rectangle
+		(start 15.24 17.78)
+		(end 203.2 109.22)
+		(stroke
+			(width 0.15)
+			(type dash)
+			(color 120 120 120 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4d6369bc-3c41-5130-bef8-31e79212e77d")
+	)
+	(rectangle
+		(start 218.44 116.84)
+		(end 406.4 200.66)
+		(stroke
+			(width 0.15)
+			(type dash)
+			(color 120 120 120 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f6c4ed28-2651-567f-b335-c07ae72921b3")
+	)
+	(text "Vibration motor"
+		(exclude_from_sim no)
+		(at 16.764 118.11 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "1bd98344-4810-5fb1-92f2-1010a2b5041b")
+	)
+	(text "Pins 1 and 2 are the\nanodes, 3 and 4 the\ncathodes, according\nto LCSC."
+		(exclude_from_sim no)
+		(at 119.38 38.1 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "37ef8575-41be-52a3-8c5c-776096475dd1")
+	)
+	(text "Buzzer"
+		(exclude_from_sim no)
+		(at 219.964 118.11 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "4f1d7fe9-ed24-52f0-8b2e-c986e9da17ce")
+	)
+	(text "Status lights: green and red, about 3 mA each"
+		(exclude_from_sim no)
+		(at 16.764 19.05 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "f351f818-f54a-56cc-a7f9-adbd03825c17")
+	)
+	(text "Two opposite timer outputs double the voltage across the buzzer."
+		(exclude_from_sim no)
+		(at 223.52 175.26 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "f7300cdc-14ae-5057-a7c1-7a8c528241d3")
+	)
+	(junction
+		(at 104.14 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6d91d278-d4b7-5c5e-8267-54b5f31203e8")
+	)
+	(junction
+		(at 104.14 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a765cd4a-9390-51d2-812c-7db74a5f3ad3")
+	)
+	(junction
+		(at 104.14 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b642bd4a-7fd5-5f29-8607-513cdd1d80bf")
+	)
+	(junction
+		(at 83.82 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5c04ade-c149-5f51-8075-321903f46fcc")
+	)
+	(junction
+		(at 109.22 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dd8da218-d391-58e1-add0-cf7baf98bb9d")
+	)
+	(junction
+		(at 109.22 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e61fa698-b0a4-5897-b233-58d9cb756833")
+	)
+	(wire
+		(pts
+			(xy 43.18 83.82) (xy 54.61 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "029ea3ea-5e72-51a5-8975-c5dc49c7217a")
+	)
+	(wire
+		(pts
+			(xy 265.43 144.78) (xy 287.02 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08c8450d-b36e-54a1-b4f2-44b7eff63282")
+	)
+	(wire
+		(pts
+			(xy 101.6 165.1) (xy 83.82 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "165d89d2-92e6-57c6-a33e-5b914f88c270")
+	)
+	(wire
+		(pts
+			(xy 43.18 43.18) (xy 54.61 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23fc0acf-cb97-5dc5-8d86-357dd0c00661")
+	)
+	(wire
+		(pts
+			(xy 96.52 43.18) (xy 104.14 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27c3d739-5f2e-597a-afe2-c0f7f67fb8fb")
+	)
+	(wire
+		(pts
+			(xy 276.86 149.86) (xy 287.02 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29414c28-5a89-5ce5-8446-815dccaeb782")
+	)
+	(wire
+		(pts
+			(xy 246.38 154.94) (xy 257.81 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b4b5c72-55a2-5cbd-aab5-e2abf04dcd9a")
+	)
+	(wire
+		(pts
+			(xy 104.14 58.42) (xy 104.14 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e236a1a-d778-5730-9330-0a3d1e2420ad")
+	)
+	(wire
+		(pts
+			(xy 43.18 63.5) (xy 54.61 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31a13653-6561-5187-837f-ed2e9368a836")
+	)
+	(wire
+		(pts
+			(xy 276.86 154.94) (xy 276.86 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38ec8d4b-dae0-54cd-b5fa-47d4388a25f8")
+	)
+	(wire
+		(pts
+			(xy 62.23 58.42) (xy 81.28 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46454470-9d89-5328-af97-e721fe33bbf3")
+	)
+	(wire
+		(pts
+			(xy 96.52 83.82) (xy 104.14 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "538df2c7-c94a-584b-9078-454674ea5aff")
+	)
+	(wire
+		(pts
+			(xy 43.18 78.74) (xy 54.61 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5666bb9c-7dfb-570e-9c3c-b00e84248747")
+	)
+	(wire
+		(pts
+			(xy 109.22 139.7) (xy 139.7 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58f5bace-7cc5-5238-9132-ec0acfd4bdf3")
+	)
+	(wire
+		(pts
+			(xy 96.52 63.5) (xy 104.14 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "676c5f49-9aa0-5b4c-affa-15346b3e8922")
+	)
+	(wire
+		(pts
+			(xy 109.22 152.4) (xy 109.22 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72032359-c8c5-5317-ac0a-1f373992a12c")
+	)
+	(wire
+		(pts
+			(xy 96.52 78.74) (xy 104.14 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7463ec8c-7e67-5164-acde-fd4ada83f086")
+	)
+	(wire
+		(pts
+			(xy 62.23 38.1) (xy 81.28 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75c1bdeb-7501-5b6e-9ce1-37a789898e65")
+	)
+	(wire
+		(pts
+			(xy 104.14 38.1) (xy 104.14 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85396502-4974-53ae-936f-f7d5a6321652")
+	)
+	(wire
+		(pts
+			(xy 43.18 58.42) (xy 54.61 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "857edf0e-9828-5f63-8800-00c8a5be9fb2")
+	)
+	(wire
+		(pts
+			(xy 109.22 149.86) (xy 109.22 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa62398c-d4ce-5ae3-a08e-5a8d55f9a7c1")
+	)
+	(wire
+		(pts
+			(xy 62.23 78.74) (xy 81.28 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab02f373-56a5-5cc5-aef8-686b9e6a1365")
+	)
+	(wire
+		(pts
+			(xy 96.52 58.42) (xy 104.14 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b32e93ec-6554-5dff-a372-c514ba7ab883")
+	)
+	(wire
+		(pts
+			(xy 139.7 152.4) (xy 109.22 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b45dfeef-51f5-59cb-9376-4cb28ce43432")
+	)
+	(wire
+		(pts
+			(xy 62.23 83.82) (xy 81.28 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c025594f-a029-55da-8f49-c8cd380f6da2")
+	)
+	(wire
+		(pts
+			(xy 83.82 165.1) (xy 68.58 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c23419f1-07b3-579f-85b2-11f51c741527")
+	)
+	(wire
+		(pts
+			(xy 246.38 144.78) (xy 257.81 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c84171f9-774c-59f6-89a2-590999064854")
+	)
+	(wire
+		(pts
+			(xy 43.18 38.1) (xy 54.61 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc87fd7b-a97d-5ab3-aeb2-836fc5a4c970")
+	)
+	(wire
+		(pts
+			(xy 62.23 43.18) (xy 81.28 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0bffedb-ee8f-5281-9318-6dc7fa310759")
+	)
+	(wire
+		(pts
+			(xy 265.43 154.94) (xy 276.86 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da532faa-c9b2-5a0e-a15f-fa62d4c15aee")
+	)
+	(wire
+		(pts
+			(xy 96.52 38.1) (xy 104.14 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbdd6dc3-d8e5-51df-89dd-5c501534f55d")
+	)
+	(wire
+		(pts
+			(xy 139.7 142.24) (xy 139.7 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc70dd14-d5c1-5819-8b91-c66f101fccc0")
+	)
+	(wire
+		(pts
+			(xy 62.23 63.5) (xy 81.28 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dedb3f81-4b84-5ce3-84fa-37f81f5b0dc5")
+	)
+	(wire
+		(pts
+			(xy 109.22 139.7) (xy 109.22 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deee12f8-0a46-522a-950b-dcaed6d5b584")
+	)
+	(wire
+		(pts
+			(xy 109.22 134.62) (xy 109.22 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e736750a-5e28-5dec-9467-81c14876c7c3")
+	)
+	(wire
+		(pts
+			(xy 104.14 78.74) (xy 104.14 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec2c3fe7-96c3-5645-a2ed-feffea996e40")
+	)
+	(global_label "LED2_G"
+		(shape input)
+		(at 43.18 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0bb17abd-b7e1-5b97-bb5e-16397894f662")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED3_G"
+		(shape input)
+		(at 43.18 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "13381b30-32ae-5d05-a83a-d0b6d96abd75")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED1_G"
+		(shape input)
+		(at 43.18 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5e36a7ed-ef83-50ab-adde-6b0cda106d94")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BUZZER_A"
+		(shape input)
+		(at 246.38 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "72cf4eb5-c327-5f72-bffc-c444ee7d924f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BUZZER_B"
+		(shape input)
+		(at 246.38 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "75a756f5-fdae-5657-a8f3-a925ecb92dec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VIBRATION"
+		(shape input)
+		(at 68.58 165.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "784807e9-2ffe-5031-9624-172ab02e09fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 68.58 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED1_R"
+		(shape input)
+		(at 43.18 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b89fa005-45b4-54a3-9972-7462e4f28d7e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED2_R"
+		(shape input)
+		(at 43.18 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d51c05c4-e6aa-58c0-8867-07c56fabbb5f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "LED3_R"
+		(shape input)
+		(at 43.18 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f23460e6-bf90-59d7-9e76-b48198566975")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 144.78 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0285e6d5-bacb-5fe8-93d1-8e99dcacc706")
+		(property "Reference" "J7"
+			(at 148.336 138.176 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "VIBRATION"
+			(at 148.336 140.462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_ZH_S2B-ZR-SM4A-TF_1x02-1MP_P1.50mm_Horizontal"
+			(at 144.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 144.78 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "S2B-ZR-SM4A-TF(LF)(SN)"
+			(at 144.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 144.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "To Vybronics VC1030B028F. JST ZH on purpose: the arm switch uses JST PH, so the two cannot be swapped"
+			(at 144.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3257bd6-f273-5327-8e84-f6e2605bead3")
+		)
+		(pin "2"
+			(uuid "56198094-e00e-5456-b9b3-4586266ccafb")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Buzzer")
+		(at 289.56 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09a891d7-7940-57f6-ab74-948f12c8a6d9")
+		(property "Reference" "BZ1"
+			(at 295.656 145.796 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PS1240P02BT"
+			(at 295.656 148.336 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Buzzer_Beeper:Buzzer_TDK_PS1240P02BT_D12.2mm_H6.5mm"
+			(at 289.56 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 289.56 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PS1240P02BT"
+			(at 289.56 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 289.56 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b25860cf-869d-5298-a6cd-8a4b6ca76f8f")
+		)
+		(pin "2"
+			(uuid "82187656-64b7-52e4-aa90-491467d69c52")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "BZ1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mayfly:LTST-C195KGJRKT")
+		(at 88.9 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c51d75f-1606-520b-89b7-75c3eabb2994")
+		(property "Reference" "D5"
+			(at 83.82 54.356 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LTST-C195KGJRKT"
+			(at 83.82 67.818 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mayfly:LED_LiteOn_LTST-C195"
+			(at 88.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C195KGJRKT"
+			(at 88.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C125104"
+			(at 88.9 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e74fc56-abef-5fec-8381-873150b638d4")
+		)
+		(pin "3"
+			(uuid "e641856d-ac21-5697-84ae-c4d163cfbb04")
+		)
+		(pin "2"
+			(uuid "2d1f2a51-4f1e-542e-b5df-71f5d7083324")
+		)
+		(pin "4"
+			(uuid "836df6c4-8d39-532c-b7fe-b3d6f87b5b44")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 43.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "22cf598c-c19c-5ce0-b42f-6ace485b2086")
+		(property "Reference" "R49"
+			(at 51.816 45.466 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 64.516 45.466 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 58.42 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07470RL"
+			(at 58.42 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114669"
+			(at 58.42 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0dad4fb-528d-5708-a245-3264a996e078")
+		)
+		(pin "2"
+			(uuid "a5022986-fa3b-5f97-a635-0aa0410290b8")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "27d0973a-d841-5560-84e9-db0abd93ee42")
+		(property "Reference" "R51"
+			(at 51.816 65.786 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 64.516 65.786 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 58.42 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07470RL"
+			(at 58.42 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114669"
+			(at 58.42 63.5 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a420c478-ed44-5063-88ad-e31a80ed89b6")
+		)
+		(pin "2"
+			(uuid "00a4332b-32e7-5a11-81f5-aab659346a79")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2842ad1f-50f7-5ffa-b04f-4ce116e68f8c")
+		(property "Reference" "#PWR110"
+			(at 112.014 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e994e66d-742d-5d47-81cf-7bbacba16d42")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "#PWR110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 261.62 154.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a163e31-e866-5b55-842b-9e4c0908c46a")
+		(property "Reference" "R56"
+			(at 261.62 152.146 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 261.62 157.734 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 261.62 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 261.62 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07220RL"
+			(at 261.62 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C107696"
+			(at 261.62 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ad3415b-e4e0-56be-81da-47b1a319720f")
+		)
+		(pin "2"
+			(uuid "f9fd062f-e3ee-593f-a9e9-4f78f3d4f9c4")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "R56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d3cf029-2694-5898-89f0-ef1a28a3cdef")
+		(property "Reference" "#PWR106"
+			(at 106.934 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3898cbc8-8219-5c3e-9e10-fb4131269cef")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "#PWR106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34513e65-666a-5849-b986-3f9f067fc59d")
+		(property "Reference" "#PWR107"
+			(at 106.934 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "40c2f500-7595-5ead-8eb4-c804aad921a2")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "#PWR107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mayfly:LTST-C195KGJRKT")
+		(at 88.9 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a6cae45-1bbe-5509-936c-21e4a8df3027")
+		(property "Reference" "D6"
+			(at 83.82 74.676 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LTST-C195KGJRKT"
+			(at 83.82 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mayfly:LED_LiteOn_LTST-C195"
+			(at 88.9 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C195KGJRKT"
+			(at 88.9 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C125104"
+			(at 88.9 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a5d5be11-1fbb-5a76-a3c6-3419de09b32e")
+		)
+		(pin "3"
+			(uuid "4a0e547a-a598-5ad2-8604-ac516fbd9d81")
+		)
+		(pin "2"
+			(uuid "a8123321-77f4-5c34-bed8-f3e7d088452d")
+		)
+		(pin "4"
+			(uuid "070ee1cd-574f-56bf-aa16-b37d69651645")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "mayfly:LTST-C195KGJRKT")
+		(at 88.9 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e3279a4-5470-58c3-8cf3-2f2396c8e1a6")
+		(property "Reference" "D4"
+			(at 83.82 34.036 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "LTST-C195KGJRKT"
+			(at 83.82 47.498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "mayfly:LED_LiteOn_LTST-C195"
+			(at 88.9 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTST-C195KGJRKT"
+			(at 88.9 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C125104"
+			(at 88.9 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72dcab7a-daf2-5443-8fa2-5b7cbe231d1c")
+		)
+		(pin "3"
+			(uuid "3efaff8a-8bb5-5eda-a6fd-cd793eb75f8a")
+		)
+		(pin "2"
+			(uuid "1c8d2af2-8104-5e0e-aa91-106653cac1c9")
+		)
+		(pin "4"
+			(uuid "a74edfac-e56e-5e2d-9aa3-a158c767262a")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 58.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a5c3670-b746-5831-abb8-0d7f81caa9c4")
+		(property "Reference" "R50"
+			(at 51.816 56.388 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 64.516 56.388 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 58.42 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07470RL"
+			(at 58.42 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114669"
+			(at 58.42 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b7d59cc-1c9e-5e56-aae4-a44b3e385730")
+		)
+		(pin "2"
+			(uuid "856e4291-b1ba-55d4-a1a1-1c981529a5c9")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 38.1 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7fb7bd82-3ab5-533d-bbb3-a1c403d88e3e")
+		(property "Reference" "R48"
+			(at 51.816 36.068 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 64.516 36.068 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 58.42 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07470RL"
+			(at 58.42 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114669"
+			(at 58.42 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a335e53e-3216-5278-b9eb-6740f1bf71d8")
+		)
+		(pin "2"
+			(uuid "8d0002d3-e0d1-5743-aab1-cf6745bfa69b")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83170402-cbc5-5f66-89f9-49375a3bb090")
+		(property "Reference" "#PWR108"
+			(at 106.934 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6982af3d-1130-56c2-a72a-44c397095c86")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "#PWR108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 83.82 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94c7278a-c733-5510-849c-eddfe16f9961")
+		(property "Reference" "R54"
+			(at 86.614 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 86.614 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 83.82 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 83.82 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14675"
+			(at 83.82 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "433d3c60-462c-593f-a785-0e9fba372cda")
+		)
+		(pin "2"
+			(uuid "781f3ce7-7b76-5687-889b-ede50411e1e1")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a92e6be-e80a-5333-b660-7a9833d44c8b")
+		(property "Reference" "#PWR111"
+			(at 86.614 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 83.82 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "50e465f6-289e-51b1-9da0-68dd14a769d2")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "#PWR111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 261.62 144.78 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b527bb62-a990-5854-833b-0a4444547009")
+		(property "Reference" "R55"
+			(at 261.62 141.986 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 261.62 147.574 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 261.62 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 261.62 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07220RL"
+			(at 261.62 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C107696"
+			(at 261.62 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1dc5b69c-183b-50c6-bbfc-9d18a1998425")
+		)
+		(pin "2"
+			(uuid "28977fc4-376a-535d-8ab9-85790a4dd73f")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 109.22 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf96a497-e944-5904-9d6a-dde3f6ecce6b")
+		(property "Reference" "#PWR109"
+			(at 112.014 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 109.22 131.064 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d7854a2-4087-5eb3-93f1-d98524558566")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "#PWR109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 78.74 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cbaac723-3042-54f0-a5b4-9b69507610bf")
+		(property "Reference" "R52"
+			(at 51.816 76.708 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 64.516 76.708 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 58.42 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07470RL"
+			(at 58.42 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114669"
+			(at 58.42 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e53194ed-8ed8-5481-8878-9db94f6a95d9")
+		)
+		(pin "2"
+			(uuid "939a5e50-b3f1-57f2-a24d-03d2c60701df")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d132df2a-ef92-5e03-b05c-3ee7e49a19cd")
+		(property "Reference" "R53"
+			(at 51.816 86.106 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 64.516 86.106 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 58.42 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07470RL"
+			(at 58.42 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C114669"
+			(at 58.42 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19ba46fb-41f9-5e6d-9579-293489765760")
+		)
+		(pin "2"
+			(uuid "24812e4f-6427-5152-a374-2838536af62b")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 106.68 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbde8163-f9cb-560e-a783-3193009a312f")
+		(property "Reference" "Q2"
+			(at 112.268 164.338 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 112.268 166.624 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 106.68 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 106.68 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20917"
+			(at 106.68 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93587125-4860-571b-aaf7-a6ddcf04de37")
+		)
+		(pin "2"
+			(uuid "5826d32b-59c3-522e-87b3-50f1985c6bc5")
+		)
+		(pin "3"
+			(uuid "1ac6a972-6cf3-5d62-8b75-c95775a83eaf")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 109.22 146.05 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f248782b-3673-5d7a-8ed3-131b5e5fc1e0")
+		(property "Reference" "D7"
+			(at 106.426 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "B5819W"
+			(at 106.426 147.32 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 109.22 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "B5819W"
+			(at 109.22 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C64885"
+			(at 109.22 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d6e4b20-8277-54e4-8ae9-cef12b337305")
+		)
+		(pin "2"
+			(uuid "b5d44bbc-b18f-594a-8d10-9c360932f708")
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35/b9213552-6291-510c-8d60-c242bbc0c106"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
 )

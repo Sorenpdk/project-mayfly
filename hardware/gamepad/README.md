@@ -2,13 +2,26 @@
 
 STM32G431, SX1280 radio, charger and screen. First board to build.
 
-Status 22 December 2026: 100 x 84 mm, four layers, parts on both sides. Fully routed. KiCad finds no errors, the board matches the schematic, and the Mayfly check is clean. Not ready to order, see Still open.
+## Version
+
+**Now: 0.1, draft, not ordered.** The same number is printed on the board and in the schematic title block. Change all three together. The git tag is set by hand when a version is ordered.
+
+| Version | Date | What changed |
+|---|---|---|
+| 0.1 draft | 23 December 2026 | Schematic brought up to date with the board: 1 A USB limit, new processor pins, side-entry plugs, 3.24 V supply, four extra 100 nF capacitors, three test points. Reasons for C1 to C3 noted. Two ground pads of USB socket J1 made 0.1 mm shorter, away from its locating holes. Checked with KiCad 10 |
+| 0.1 draft | 22 December 2026 | Board laid out again with parts on both sides |
+
+Add a line for every change to the schematic or board, newest first.
+
+## Status
+
+23 December 2026: 100 x 84 mm, four layers, parts on both sides. Fully routed. KiCad finds no errors, the board matches the schematic, and the Mayfly check is clean. Not ready to order, see Still open.
 
 Layers: signals and ground on top, ground, 3.3 V, ground and signals at the bottom. Meant for JLCPCB stackup JLC04161H-7628.
 
 The battery holder, the processor's five supply capacitors, the LED resistors, a few small parts and some test points sit on the back. Eight signals take short hops in the 3.3 V layer: BTN_KILL, BTN_MENU1, BTN_MENU2 (longest, 11 mm), BTN_MENU4, LED1_R, NRST, the charger's TS and USB_PRESENT_N. The ground layer carries no tracks.
 
-KiCad still shows 36 warnings: printed outlines of the side-entry plugs past the board edge (27), button outlines over their own pads (7), one minus sign beside J4, and the USB socket's ground pads, which are joined to the ground area on purpose.
+KiCad 10 still shows 46 warnings: printed outlines of the side-entry plugs past the board edge (27), button outlines over their own holes (14), one minus sign beside R19, and four footprints that differ from KiCad's library (U2, U5, J1, J8). Compared with the schematic it also notes 153 part number fields that are not copied to the board. That is harmless.
 
 Open `gamepad.kicad_pro` in KiCad. Our own symbols and footprints are in `../library`.
 
@@ -30,6 +43,9 @@ Open `gamepad.kicad_pro` in KiCad. Our own symbols and footprints are in `../lib
 - Lower the radio power while disarmed, and dim the screen while armed
 
 ## Still open
+
+- Arm switch: J5 is on the left side of the board, but the case has the switch in the right grip
+- Mode switch: J6 is on the board, but the case has no hole for the switch
 
 - Antenna track: 0.32 mm wide for 50 ohm. Check the width in JLCPCB's impedance calculator before ordering
 - Gimbal connector, voltage and pin order: J3 and J4 are placeholders until a RadioMaster Zorro gimbal is measured

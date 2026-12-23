@@ -14,7 +14,13 @@ The numbers and sources are in `LAYOUT_GUIDE.md`. Two checks run while we route:
 ## Routing
 
 1. Start from JLCPCB's four-layer stackup JLC04161H-7628: top signals, ground, 3.3 V, bottom signals.
-2. Keep the ground and 3.3 V layers whole. No tracks on them. (K)
+2. The ground and 3.3 V layers may carry short signal tracks when the outer layers run out of room, but never split them or degrade them badly:
+   - Keep inner tracks short (hops, not long runs). Never let a track or a row of vias cut a plane in two or leave an island.
+   - No inner tracks for power, radio, stick, USB or crystal nets. (K)
+   - No inner tracks under analog areas: the radio and its antenna filter, the stick inputs, the processor's analog supply (VDDA) and the switching converter.
+   - Prefer the 3.3 V layer for signals. Keep ground whole under the radio, the USB pair and other fast signals, since it is their return path.
+   - High-current paths stay on the outer layers.
+   - After routing, check that each plane is still one piece with no narrow necks, and list which signals use an inner layer.
 3. Route in this order: power, radio, USB, crystals, sensors and sticks, then everything else.
 4. Normal tracks are 0.2 mm. Gaps are at least 0.2 mm, and vias at least 0.5 mm with a 0.3 mm hole. (K for gaps and vias)
 5. Size power copper for its current, and check the narrowest spot, not only the average. KiCad does not report a narrow neck in a copper area.

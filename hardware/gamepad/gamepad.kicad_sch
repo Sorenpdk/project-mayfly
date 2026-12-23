@@ -1,86 +1,397 @@
-(kicad_sch (version 20230121) (generator eeschema)
-
-  (uuid ee6c5408-5f1e-55f9-b20e-8985a4921e35)
-
-  (paper "A4")
-
-  (title_block
-    (title "Mayfly gamepad")
-    (date "2026-12-19")
-    (rev "0.1")
-    (company "Project Mayfly")
-    (comment 1 "First draft, not reviewed. Do not order boards from this version.")
-  )
-
-  (lib_symbols
-  )
-
-
-  (text "Project Mayfly: gamepad" (at 25.4 20.32 0)
-    (effects (font (size 4 4) bold) (justify left top))
-    (uuid 8815b618-92cd-5ca1-905e-e763b110c062))
-  (text "First draft. Sheets share signals through global labels with the same name." (at 25.4 30.48 0)
-    (effects (font (size 1.8 1.8)) (justify left top))
-    (uuid df7da8c6-7ea5-536a-b6ab-02d8c359b5bd))
-  (sheet (at 25.4 50.8) (size 71.12 25.4) (fields_autoplaced)
-    (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid c21f03a0-f7af-5366-9e18-aa897e1f8f64)
-    (property "Sheetname" "1 Power" (at 25.4 49.784 0) (effects (font (size 2 2)) (justify left bottom)))
-    (property "Sheetfile" "power.kicad_sch" (at 25.4 77.216 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35" (page "2"))))
-  )
-  (text "USB-C, charger, cell, 3.3 V supply" (at 27.94 60.96 0)
-    (effects (font (size 1.5 1.5)) (justify left top))
-    (uuid a9d2d702-49b4-5e28-a78c-a6a4cd601c8a))
-  (sheet (at 111.76 50.8) (size 71.12 25.4) (fields_autoplaced)
-    (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid 3a597d03-ce8b-52c9-a41e-5745ee3f6dc8)
-    (property "Sheetname" "2 Processor" (at 111.76 49.784 0) (effects (font (size 2 2)) (justify left bottom)))
-    (property "Sheetfile" "processor.kicad_sch" (at 111.76 77.216 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35" (page "3"))))
-  )
-  (text "STM32G431, reset, boot, debugger" (at 114.3 60.96 0)
-    (effects (font (size 1.5 1.5)) (justify left top))
-    (uuid 375b86dd-95bf-5451-bab4-9b7a5d3bd7d2))
-  (sheet (at 198.12 50.8) (size 71.12 25.4) (fields_autoplaced)
-    (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid 90eda9f6-cda7-5124-9df7-a9a7bf7f51ec)
-    (property "Sheetname" "3 Controls" (at 198.12 49.784 0) (effects (font (size 2 2)) (justify left bottom)))
-    (property "Sheetfile" "controls.kicad_sch" (at 198.12 77.216 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35" (page "4"))))
-  )
-  (text "Sticks, switches, buttons" (at 200.66 60.96 0)
-    (effects (font (size 1.5 1.5)) (justify left top))
-    (uuid b600371d-0d10-55eb-80ea-c8c2c193e5fd))
-  (sheet (at 25.4 96.52) (size 71.12 25.4) (fields_autoplaced)
-    (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid b9213552-6291-510c-8d60-c242bbc0c106)
-    (property "Sheetname" "4 Alerts" (at 25.4 95.504 0) (effects (font (size 2 2)) (justify left bottom)))
-    (property "Sheetfile" "alerts.kicad_sch" (at 25.4 122.936 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35" (page "5"))))
-  )
-  (text "Lights, buzzer, vibration" (at 27.94 106.68 0)
-    (effects (font (size 1.5 1.5)) (justify left top))
-    (uuid e463feb7-8e0a-593e-ae87-ac2cf2250b3f))
-  (sheet (at 111.76 96.52) (size 71.12 25.4) (fields_autoplaced)
-    (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid 5b87543f-fca3-51fe-a6ad-be3723d327f3)
-    (property "Sheetname" "5 Radio" (at 111.76 95.504 0) (effects (font (size 2 2)) (justify left bottom)))
-    (property "Sheetfile" "radio.kicad_sch" (at 111.76 122.936 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35" (page "6"))))
-  )
-  (text "SX1280 and antenna" (at 114.3 106.68 0)
-    (effects (font (size 1.5 1.5)) (justify left top))
-    (uuid 55c62f99-7f48-5c85-9b43-c8962bb5045e))
-  (sheet (at 198.12 96.52) (size 71.12 25.4) (fields_autoplaced)
-    (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0.0000)) (uuid 10c58334-2d5e-5223-b4f6-4e33b7e845cf)
-    (property "Sheetname" "6 Screen" (at 198.12 95.504 0) (effects (font (size 2 2)) (justify left bottom)))
-    (property "Sheetfile" "screen.kicad_sch" (at 198.12 122.936 0) (effects (font (size 1.27 1.27)) (justify left top)))
-    (instances (project "gamepad" (path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35" (page "7"))))
-  )
-  (text "2.8 inch colour panel, backlight" (at 200.66 106.68 0)
-    (effects (font (size 1.5 1.5)) (justify left top))
-    (uuid 3678cdca-ef67-56f3-87e7-7aa703b6f0b8))
-  (text "Waiting for samples: gimbal connector, voltage and pin order.\nTo do: LCSC numbers for the small parts." (at 25.4 147.32 0)
-    (effects (font (size 1.8 1.8)) (justify left top))
-    (uuid deb2f4a5-3704-5a02-8461-71b1accd390b))
-
-  (sheet_instances
-    (path "/" (page "1"))
-  )
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ee6c5408-5f1e-55f9-b20e-8985a4921e35")
+	(paper "A4")
+	(title_block
+		(title "Mayfly gamepad")
+		(date "2026-12-19")
+		(rev "0.1")
+		(company "Project Mayfly")
+		(comment 1 "First draft, not reviewed. Do not order boards from this version.")
+	)
+	(lib_symbols)
+	(text "2.8 inch colour panel, backlight"
+		(exclude_from_sim no)
+		(at 200.66 106.68 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "3678cdca-ef67-56f3-87e7-7aa703b6f0b8")
+	)
+	(text "STM32G431, reset, boot, debugger"
+		(exclude_from_sim no)
+		(at 114.3 60.96 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "375b86dd-95bf-5451-bab4-9b7a5d3bd7d2")
+	)
+	(text "SX1280 and antenna"
+		(exclude_from_sim no)
+		(at 114.3 106.68 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "55c62f99-7f48-5c85-9b43-c8962bb5045e")
+	)
+	(text "Project Mayfly: gamepad"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font
+				(size 4 4)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "8815b618-92cd-5ca1-905e-e763b110c062")
+	)
+	(text "USB-C, charger, cell, 3.3 V supply"
+		(exclude_from_sim no)
+		(at 27.94 60.96 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "a9d2d702-49b4-5e28-a78c-a6a4cd601c8a")
+	)
+	(text "Sticks, switches, buttons"
+		(exclude_from_sim no)
+		(at 200.66 60.96 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "b600371d-0d10-55eb-80ea-c8c2c193e5fd")
+	)
+	(text "Waiting for samples: gimbal connector, voltage and pin order.\nTo do: LCSC numbers for the small parts."
+		(exclude_from_sim no)
+		(at 25.4 147.32 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "deb2f4a5-3704-5a02-8461-71b1accd390b")
+	)
+	(text "First draft. Sheets share signals through global labels with the same name."
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "df7da8c6-7ea5-536a-b6ab-02d8c359b5bd")
+	)
+	(text "Lights, buzzer, vibration"
+		(exclude_from_sim no)
+		(at 27.94 106.68 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "e463feb7-8e0a-593e-ae87-ac2cf2250b3f")
+	)
+	(sheet
+		(at 198.12 96.52)
+		(size 71.12 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "10c58334-2d5e-5223-b4f6-4e33b7e845cf")
+		(property "Sheetname" "6 Screen"
+			(at 198.12 95.504 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "screen.kicad_sch"
+			(at 198.12 122.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 50.8)
+		(size 71.12 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3a597d03-ce8b-52c9-a41e-5745ee3f6dc8")
+		(property "Sheetname" "2 Processor"
+			(at 111.76 49.784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "processor.kicad_sch"
+			(at 111.76 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 96.52)
+		(size 71.12 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5b87543f-fca3-51fe-a6ad-be3723d327f3")
+		(property "Sheetname" "5 Radio"
+			(at 111.76 95.504 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "radio.kicad_sch"
+			(at 111.76 122.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 198.12 50.8)
+		(size 71.12 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "90eda9f6-cda7-5124-9df7-a9a7bf7f51ec")
+		(property "Sheetname" "3 Controls"
+			(at 198.12 49.784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "controls.kicad_sch"
+			(at 198.12 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 96.52)
+		(size 71.12 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b9213552-6291-510c-8d60-c242bbc0c106")
+		(property "Sheetname" "4 Alerts"
+			(at 25.4 95.504 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "alerts.kicad_sch"
+			(at 25.4 122.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 50.8)
+		(size 71.12 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c21f03a0-f7af-5366-9e18-aa897e1f8f64")
+		(property "Sheetname" "1 Power"
+			(at 25.4 49.784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25.4 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gamepad"
+				(path "/ee6c5408-5f1e-55f9-b20e-8985a4921e35"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
